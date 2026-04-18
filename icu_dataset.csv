@@ -1,0 +1,1201 @@
+patient_id,age,gender,diagnosis,admission_date,discharge_date,icu_admission,ventilator_used,outcome
+PT0001,73.0,Male,Post-Op,2023-11-24,2023-11-27,Yes,No,Recovered
+PT0002,62.0,Female,Stroke,2023-02-27,2023-03-07,Yes,No,Recovered
+PT0003,76.0,Female,Pneumonia,2023-01-13,2023-01-22,Yes,No,Recovered
+PT0004,92.0,Female,Stroke,2023-05-21,2023-05-23,No,No,Recovered
+PT0005,60.0,Female,Pneumonia,2023-05-06,2023-05-09,No,No,Recovered
+PT0006,60.0,Female,Pneumonia,2023-04-25,2023-05-03,Yes,Yes,Deceased
+PT0007,93.0,Male,Trauma,2023-03-13,2023-03-20,Yes,No,Recovered
+PT0008,78.0,Male,Pneumonia,2023-02-22,2023-02-26,No,No,Deceased
+PT0009,56.0,Female,Heart Failure,2023-12-13,2023-12-14,No,No,Recovered
+PT0010,74.0,Male,Post-Op,2023-10-07,2023-10-11,Yes,No,Recovered
+PT0011,56.0,Female,Stroke,2023-02-14,,Y,No,Deceased
+PT0012,56.0,Female,Sepsis,2023-10-30,2023-11-07,Yes,No,Recovered
+PT0013,69.0,Male,Sepsis,2023-08-05,2023-08-13,Yes,Yes,Deceased
+PT0014,30.0,Male,Sepsis,2023-01-17,2023-01-23,Yes,No,Recovered
+PT0015,33.0,Female,Stroke,2023-01-16,2023-01-23,Yes,Yes,Recovered
+PT0016,54.0,Male,Pneumonia,2023-02-17,2023-02-20,No,No,Recovered
+PT0017,46.0,Female,Sepsis,2023-04-22,2023-04-25,Yes,No,Recovered
+PT0018,70.0,Male,Trauma,2023-04-30,2023-05-08,Yes,No,Recovered
+PT0019,48.0,Female,Heart Failure,2023-09-16,2023-09-21,Yes,No,Recovered
+PT0020,39.0,Male,Pneumonia,2023-11-05,2023-11-15,Yes,Yes,Recovered
+PT0021,91.0,Female,Heart Failure,2023-01-14,2023-01-22,Yes,No,Deceased
+PT0022,60.0,Male,Stroke,2023-10-15,2023-10-18,Yes,No,Deceased
+PT0023,66.0,Female,Sepsis,2023-04-12,2023-04-25,Yes,Yes,Recovered
+PT0024,39.0,Male,Pneumonia,2023-11-29,2023-12-04,No,No,Recovered
+PT0025,55.0,Female,Post-Op,2023-12-26,2024-01-04,Yes,No,Recovered
+PT0026,66.0,Female,Heart Failure,2023-10-07,2023-10-12,No,No,Recovered
+PT0027,44.0,Male,Heart Failure,2023-08-03,2023-08-06,Yes,No,Recovered
+PT0028,71.0,Male,Pneumonia,2023-04-23,2023-04-25,No,No,Recovered
+PT0029,54.0,Male,Sepsis,2023-08-18,2023-08-28,Yes,Yes,Deceased
+PT0030,59.0,Female,Sepsis,2023-10-29,2023-11-04,Yes,Yes,Recovered
+PT0031,54.0,Female,Pneumonia,2023-05-23,2023-05-30,Yes,Yes,Recovered
+PT0032,98.0,Male,Pneumonia,2023-01-04,2023-01-13,Yes,Yes,Recovered
+PT0033,64.0,Male,Sepsis,2023-03-23,2023-04-07,Yes,Yes,Deceased
+PT0034,45.0,Male,Post-Op,2023-12-24,2023-12-26,No,No,Recovered
+PT0035,79.0,Female,Trauma,2023-08-05,2023-08-15,Yes,No,Recovered
+PT0036,43.0,Male,Post-Op,2023-06-24,2023-07-01,Yes,No,Deceased
+PT0037,68.0,Female,Post-Op,2023-05-23,2023-05-25,No,No,Recovered
+PT0038,29.0,Male,Pneumonia,2023-03-21,2023-03-23,No,No,Recovered
+PT0039,41.0,Female,Trauma,2023-04-21,2023-04-30,Yes,No,Recovered
+PT0040,68.0,Male,Sepsis,2023-06-22,2023-07-05,Yes,Yes,Deceased
+PT0041,78.0,Male,Trauma,2023-02-22,2023-03-01,Yes,No,Recovered
+PT0042,68.0,Female,Trauma,2023-02-17,2023-02-26,Yes,No,Recovered
+PT0043,62.0,Female,Stroke,2023-07-14,2023-07-17,Yes,No,Recovered
+PT0044,59.0,Female,Trauma,2023-02-19,2023-02-25,Yes,No,Recovered
+PT0045,38.0,Male,Heart Failure,2023-07-03,2023-07-06,No,No,Recovered
+PT0046,52.0,Male,Pneumonia,2023-06-26,2023-07-03,Yes,Yes,Recovered
+PT0047,56.0,Female,Pneumonia,2023-11-06,2023-11-08,No,No,Recovered
+PT0048,84.0,Female,Heart Failure,2023-05-16,2023-05-20,Yes,No,Recovered
+PT0049,71.0,Male,Sepsis,2023-01-23,2023-02-04,Yes,No,Recovered
+PT0050,33.0,Male,Stroke,2023-08-24,2023-08-27,No,No,Recovered
+PT0051,70.0,Male,Trauma,2023-10-02,2023-10-10,Yes,No,Recovered
+PT0052,58.0,Female,Sepsis,2023-03-05,2023-03-12,Yes,No,Recovered
+PT0053,52.0,Male,Post-Op,2023-07-13,2023-07-17,No,No,Recovered
+PT0054,76.0,Male,Trauma,2023-02-10,2023-02-16,Yes,No,Recovered
+PT0055,83.0,Male,Trauma,2023-10-10,2023-10-23,Yes,Yes,Deceased
+PT0056,81.0,Male,Trauma,2023-05-31,2023-06-10,N,No,Recovered
+PT0057,49.0,Male,Heart Failure,2023-11-18,2023-11-25,Yes,No,Recovered
+PT0058,59.0,Male,Trauma,2023-11-13,2023-11-19,Yes,Yes,Recovered
+PT0059,70.0,Male,Post-Op,2023-07-05,2023-07-12,Yes,No,Recovered
+PT0060,82.0,Female,Sepsis,2023-10-23,2023-11-03,Yes,Yes,Recovered
+PT0061,56.0,Male,Heart Failure,2023-04-09,2023-04-11,No,No,Recovered
+PT0062,61.0,Male,Stroke,2023-12-27,2024-01-06,Yes,No,Recovered
+PT0063,45.0,Female,Pneumonia,2023-02-05,2023-02-12,Yes,Yes,Recovered
+PT0064,43.0,Female,Stroke,2023-01-24,2023-01-27,No,No,Recovered
+PT0065,79.0,Male,Stroke,2023-12-05,2023-12-10,No,No,Recovered
+PT0066,89.0,Male,Sepsis,2023-04-27,2023-05-07,Yes,Yes,Deceased
+PT0067,63.0,Male,Heart Failure,2023-05-29,2023-06-01,No,No,Recovered
+PT0068,83.0,Female,Post-Op,2023-02-10,2023-02-16,Yes,No,Recovered
+PT0069,71.0,Female,Heart Failure,2023-04-30,2023-05-04,No,No,Recovered
+PT0070,53.0,Female,Sepsis,2023-02-21,2023-03-02,Yes,No,Recovered
+PT0071,71.0,Female,Sepsis,2023-07-14,2023-07-21,Yes,Yes,Deceased
+PT0072,92.0,Female,Pneumonia,2023-05-23,2023-06-06,Yes,Yes,Recovered
+PT0073,64.0,Male,Trauma,2023-08-21,2023-08-23,Yes,No,Recovered
+PT0074,93.0,Male,Pneumonia,2023-11-22,2023-12-04,Yes,Yes,Deceased
+PT0075,18.0,Female,Stroke,2023-07-06,2023-07-10,No,No,Recovered
+PT0076,79.0,Female,Pneumonia,2023-03-25,2023-03-28,No,No,Recovered
+PT0077,66.0,Male,Pneumonia,2023-07-09,2023-07-11,No,No,Recovered
+PT0078,59.0,Female,Post-Op,2023-07-01,2023-07-06,No,No,Deceased
+PT0079,66.0,Male,Stroke,2023-04-18,2023-04-24,Yes,No,Recovered
+PT0080,29.0,Male,Sepsis,2023-12-10,2023-12-17,Yes,Yes,Deceased
+PT0081,61.0,Male,Pneumonia,2023-05-17,2023-05-19,No,No,Recovered
+PT0082,71.0,Male,Sepsis,2023-12-26,2024-01-11,Yes,Yes,Deceased
+PT0083,91.0,Female,Heart Failure,2023-12-16,2023-12-19,No,No,Deceased
+PT0084,55.0,Male,Stroke,2023-11-28,2023-12-04,Yes,No,Recovered
+PT0085,50.0,Female,Sepsis,2023-02-06,2023-02-11,Yes,Yes,Recovered
+PT0086,55.0,Female,Pneumonia,2023-11-08,2023-11-09,No,No,Recovered
+PT0087,81.0,Female,Pneumonia,2023-11-22,2023-12-01,Yes,Yes,Deceased
+PT0088,70.0,Male,Trauma,2023-03-29,2023-04-02,No,No,Recovered
+PT0089,55.0,Male,Trauma,2023-10-01,2023-10-02,No,No,Recovered
+PT0090,74.0,Male,Sepsis,2023-05-06,2023-05-17,Yes,Yes,Deceased
+PT0091,66.0,Female,Post-Op,2023-03-25,2023-03-28,No,No,Recovered
+PT0092,82.0,Female,Pneumonia,2023-08-25,2023-08-27,No,No,Recovered
+PT0093,52.0,Male,Pneumonia,2023-07-14,2023-07-15,No,No,Recovered
+PT0094,59.0,Female,Post-Op,2023-05-19,2023-05-24,Yes,No,Recovered
+PT0095,57.0,Male,Trauma,2023-11-24,2023-11-30,Yes,No,Recovered
+PT0096,38.0,Female,Trauma,2023-12-19,2023-12-25,Yes,No,Recovered
+PT0097,70.0,Male,Heart Failure,2023-10-13,2023-10-18,Yes,No,Recovered
+PT0098,69.0,Female,Pneumonia,2023-04-23,2023-04-29,Yes,Yes,Recovered
+PT0099,65.0,Male,Post-Op,2023-12-17,2023-12-20,Yes,No,Deceased
+PT0100,60.0,Female,Pneumonia,2023-06-16,2023-06-21,No,No,Recovered
+PT0101,39.0,Female,Heart Failure,2023-01-29,2023-02-01,No,No,Recovered
+PT0102,57.0,Female,Pneumonia,2023-04-28,2023-05-09,Yes,Yes,Recovered
+PT0103,58.0,Male,Stroke,2023-01-17,2023-01-22,No,No,Recovered
+PT0104,50.0,Male,Pneumonia,2023-06-11,2023-06-14,No,No,Recovered
+PT0105,62.0,Male,Sepsis,2023-07-25,2023-08-01,Yes,No,Recovered
+PT0106,72.0,Male,Trauma,2023-05-18,2023-05-25,Yes,No,Recovered
+PT0107,98.0,Male,Sepsis,2023-02-03,2023-02-16,Yes,No,Recovered
+PT0108,68.0,Female,Heart Failure,2023-04-19,2023-04-25,Yes,No,Recovered
+PT0109,69.0,Female,Pneumonia,2023-10-18,2023-10-21,No,No,Recovered
+PT0110,63.0,Male,Sepsis,2023-06-11,2023-06-14,Yes,Yes,Recovered
+PT0111,30.0,Male,Sepsis,2023-04-19,2023-04-23,No,No,Recovered
+PT0112,64.0,Male,Sepsis,2023-12-02,2023-12-03,No,No,Recovered
+PT0113,66.0,Female,Post-Op,2023-09-13,2023-09-16,Yes,No,Recovered
+PT0114,99.0,Male,Pneumonia,2023-07-22,2023-08-04,Yes,Yes,Recovered
+PT0115,61.0,Female,Trauma,2023-11-26,2023-12-01,Yes,No,Recovered
+PT0116,70.0,Male,Heart Failure,2023-08-23,2023-08-29,Yes,Yes,Recovered
+PT0117,64.0,Female,Pneumonia,2023-03-15,2023-03-18,No,No,Recovered
+PT0118,43.0,Female,Heart Failure,2023-05-16,2023-05-20,Yes,No,Recovered
+PT0119,85.0,Male,Heart Failure,2023-03-13,2023-03-22,Yes,No,Recovered
+PT0120,78.0,Female,Post-Op,2023-05-07,2023-05-08,No,No,Recovered
+PT0121,79.0,Male,Pneumonia,2023-10-15,2023-10-18,No,No,Recovered
+PT0122,,Female,Pneumonia,2023-10-03,2023-10-08,No,No,Recovered
+PT0123,90.0,Male,Post-Op,2023-05-15,2023-05-18,Yes,No,Deceased
+PT0124,39.0,Female,Trauma,2023-10-27,2023-11-02,Yes,No,Recovered
+PT0125,75.0,Female,Post-Op,2023-08-08,2023-08-11,No,No,Recovered
+PT0126,99.0,Female,Pneumonia,2023-10-26,2023-11-04,Yes,Yes,Deceased
+PT0127,47.0,Female,Post-Op,2023-07-24,2023-07-29,No,No,Recovered
+PT0128,54.0,Male,Heart Failure,2023-07-05,2023-07-09,No,No,Recovered
+PT0129,66.0,Male,Heart Failure,2023-04-23,2023-04-29,Yes,No,Recovered
+PT0130,55.0,Male,Pneumonia,2023-03-12,2023-03-14,Yes,Yes,Recovered
+PT0131,37.0,Male,Heart Failure,2023-09-18,2023-09-20,No,No,Recovered
+PT0132,66.0,Female,Sepsis,2023-09-10,2023-09-20,Yes,Yes,Recovered
+PT0133,45.0,Male,Pneumonia,2023-02-16,2023-02-17,No,No,Recovered
+PT0134,73.0,Female,Post-Op,2023-01-25,2023-02-02,Yes,No,Recovered
+PT0135,48.0,Female,Pneumonia,2023-02-26,2023-03-03,No,No,Recovered
+PT0136,92.0,Female,Sepsis,2023-03-20,2023-04-03,Yes,No,Recovered
+PT0137,50.0,Male,Sepsis,2023-11-18,2023-11-25,Yes,No,Recovered
+PT0138,59.0,Female,Trauma,2023-03-23,2023-03-27,Yes,No,Recovered
+PT0139,79.0,Female,Heart Failure,2023-12-15,2023-12-21,Yes,No,Recovered
+PT0140,42.0,Male,Pneumonia,2023-08-05,2023-08-09,No,No,Recovered
+PT0141,69.0,Female,Post-Op,2023-11-02,2023-11-05,No,No,Recovered
+PT0142,88.0,Female,Post-Op,2023-02-02,2023-02-15,Yes,No,Recovered
+PT0143,36.0,Male,Pneumonia,2023-07-17,2023-07-18,No,No,Deceased
+PT0144,68.0,Male,Stroke,2023-07-15,2023-07-18,Yes,No,Deceased
+PT0145,69.0,Male,Post-Op,2023-11-02,2023-11-06,Yes,No,Recovered
+PT0146,79.0,Male,Stroke,2023-08-28,2023-08-29,No,No,Recovered
+PT0147,42.0,Male,Sepsis,2023-09-28,2023-10-04,Yes,Yes,Recovered
+PT0148,41.0,Male,Post-Op,2023-05-09,2023-05-13,No,No,Recovered
+PT0149,74.0,Male,Heart Failure,2023-10-11,2023-10-16,Yes,No,Deceased
+PT0150,70.0,Male,Pneumonia,2023-01-06,2023-01-15,Yes,Yes,Recovered
+PT0151,69.0,Female,Pneumonia,2023-12-15,2023-12-28,Yes,No,Recovered
+PT0152,71.0,Male,Sepsis,2023-02-28,2023-03-14,Yes,No,Recovered
+PT0153,52.0,Female,Sepsis,2023-12-16,2023-12-21,Yes,Yes,Deceased
+PT0154,69.0,Male,Post-Op,2023-10-02,2023-10-11,Yes,No,Recovered
+PT0155,70.0,Male,Sepsis,2023-05-17,2023-05-24,Yes,Yes,Deceased
+PT0156,52.0,Male,Pneumonia,2023-11-25,2023-12-01,Yes,Yes,Recovered
+PT0157,98.0,Male,Heart Failure,2023-06-24,2023-07-07,Yes,No,Recovered
+PT0158,73.0,Male,Sepsis,2023-02-27,2023-03-11,Yes,No,Recovered
+PT0159,43.0,Female,Trauma,2023-05-31,2023-06-05,No,No,Recovered
+PT0160,76.0,Male,Pneumonia,2023-08-11,2023-08-19,Yes,Yes,Recovered
+PT0161,47.0,Female,Pneumonia,2023-03-22,2023-03-26,No,No,Deceased
+PT0162,79.0,Female,Pneumonia,2023-08-21,2023-08-22,No,No,Recovered
+PT0163,85.0,Male,Pneumonia,2023-01-02,2023-01-15,Yes,Yes,Recovered
+PT0164,50.0,Male,Sepsis,2023-05-15,2023-05-27,Yes,No,Deceased
+PT0165,82.0,Female,Stroke,2023-09-14,2023-09-25,Yes,No,Deceased
+PT0166,72.0,Male,Trauma,2023-04-02,2023-04-10,Yes,No,Recovered
+PT0167,79.0,Male,Pneumonia,2023-09-17,2023-09-18,No,No,Recovered
+PT0168,99.0,Female,Stroke,2023-02-24,2023-03-04,Yes,No,Recovered
+PT0169,60.0,Male,Stroke,2023-11-17,2023-11-19,No,No,Recovered
+PT0170,51.0,Female,Post-Op,2023-06-02,2023-06-06,No,No,Recovered
+PT0171,48.0,Female,Pneumonia,2023-11-24,2023-12-06,Yes,Yes,Deceased
+PT0172,50.0,Male,Pneumonia,2023-09-17,2023-09-19,No,No,Recovered
+PT0173,63.0,Male,Pneumonia,2023-11-08,2023-11-16,Yes,Yes,Deceased
+PT0174,71.0,Male,Stroke,2023-04-12,2023-04-13,No,No,Recovered
+PT0175,69.0,Male,Post-Op,2023-03-20,2023-03-23,No,No,Recovered
+PT0176,79.0,Male,Sepsis,2023-07-11,2023-07-22,Yes,Yes,Deceased
+PT0177,65.0,Female,Pneumonia,2023-03-24,2023-03-27,No,No,Recovered
+PT0178,91.0,Male,Trauma,2023-10-04,2023-10-11,Yes,No,Deceased
+PT0179,60.0,Male,Post-Op,2023-09-29,2023-10-03,No,No,Recovered
+PT0180,99.0,Female,Trauma,2023-01-01,2023-01-08,Yes,No,Deceased
+PT0181,76.0,Female,Post-Op,2023-11-03,2023-11-10,Yes,No,Recovered
+PT0182,49.0,Female,Pneumonia,2023-06-15,2023-06-18,Yes,Yes,Recovered
+PT0183,45.0,Male,Heart Failure,2023-09-08,2023-09-14,Yes,No,Recovered
+PT0184,,Female,Stroke,2023-01-10,2023-01-14,Yes,No,Recovered
+PT0185,60.0,Male,Sepsis,2023-02-27,2023-03-03,Yes,No,Recovered
+PT0186,77.0,Male,Heart Failure,2023-07-05,2023-07-10,No,No,Recovered
+PT0187,73.0,Male,Stroke,2023-06-07,2023-06-08,No,No,Recovered
+PT0188,63.0,Female,Sepsis,2023-05-03,2023-05-10,Yes,No,Recovered
+PT0189,49.0,Male,Post-Op,2023-01-30,2023-02-02,No,No,Recovered
+PT0190,37.0,Male,Heart Failure,2023-05-04,2023-05-08,Yes,No,Recovered
+PT0191,56.0,Male,Trauma,2023-10-18,2023-10-23,Yes,Yes,Deceased
+PT0192,80.0,Male,Sepsis,2023-02-10,2023-02-27,Yes,Yes,Recovered
+PT0193,68.0,Female,Pneumonia,2023-02-13,2023-02-23,Yes,Yes,Deceased
+PT0194,42.0,Female,Stroke,2023-09-06,2023-09-08,Yes,No,Recovered
+PT0195,68.0,Female,Pneumonia,2023-02-05,2023-02-16,Yes,Yes,Recovered
+PT0196,71.0,Male,Stroke,2023-09-30,2023-10-02,No,No,Recovered
+PT0197,49.0,Male,Post-Op,2023-03-06,2023-03-11,No,No,Recovered
+PT0198,67.0,Male,Sepsis,2023-03-07,2023-03-17,Yes,No,Recovered
+PT0199,66.0,Male,Heart Failure,2023-12-04,2023-12-08,Yes,Yes,Recovered
+PT0200,44.0,Male,Heart Failure,2023-09-01,2023-09-04,No,No,Recovered
+PT0201,71.0,Female,Pneumonia,2023-10-09,2023-10-11,No,No,Recovered
+PT0202,75.0,Male,Trauma,2023-03-26,2023-04-02,Yes,No,Recovered
+PT0203,84.0,Male,Post-Op,2023-05-16,2023-05-21,Yes,No,Recovered
+PT0204,83.0,Male,Stroke,2023-09-28,2023-10-08,Yes,No,Recovered
+PT0205,40.0,Male,Stroke,2023-11-07,2023-11-09,No,No,Recovered
+PT0206,48.0,Male,Heart Failure,2023-08-05,,Yes,Yes,Recovered
+PT0207,74.0,Female,Trauma,2023-04-19,2023-04-26,Yes,No,Recovered
+PT0208,74.0,Female,Stroke,2023-10-04,2023-10-10,Yes,No,Recovered
+PT0209,74.0,Female,Stroke,2023-12-20,2023-12-22,No,No,Recovered
+PT0210,99.0,Male,Post-Op,2023-04-13,2023-04-14,No,No,Recovered
+PT0211,75.0,Male,Pneumonia,2023-06-09,2023-06-10,No,No,Recovered
+PT0212,85.0,Male,Post-Op,2023-07-24,2023-07-28,Yes,No,Recovered
+PT0213,82.0,Male,Sepsis,2023-12-10,2023-12-21,Yes,Yes,Deceased
+PT0214,76.0,Female,Pneumonia,2023-11-29,2023-12-08,Yes,Yes,Deceased
+PT0215,59.0,Male,Pneumonia,2023-07-11,2023-07-13,No,No,Recovered
+PT0216,78.0,Male,Trauma,2023-08-13,2023-08-24,Yes,No,Recovered
+PT0217,51.0,Male,Post-Op,2023-09-22,2023-09-25,No,No,Recovered
+PT0218,60.0,Male,Stroke,2023-08-20,2023-08-23,Yes,No,Recovered
+PT0219,56.0,Female,Stroke,2023-03-03,2023-03-06,Yes,No,Recovered
+PT0220,66.0,Male,Heart Failure,2023-05-07,2023-05-12,Yes,No,Deceased
+PT0221,99.0,Male,Trauma,2023-04-26,2023-05-04,Yes,No,Recovered
+PT0222,31.0,Male,Heart Failure,2023-02-02,2023-02-06,Yes,No,Deceased
+PT0223,77.0,Male,Pneumonia,2023-06-23,2023-07-03,Yes,Yes,Recovered
+PT0224,35.0,Female,Sepsis,2023-01-11,2023-01-16,No,No,Recovered
+PT0225,56.0,Female,Post-Op,2023-10-29,2023-10-30,No,No,Recovered
+PT0226,84.0,Female,Stroke,2023-10-11,2023-10-19,Yes,No,Recovered
+PT0227,66.0,Female,Pneumonia,2023-04-28,2023-05-02,No,No,Deceased
+PT0228,45.0,Male,Sepsis,2023-10-29,2023-11-02,No,No,Recovered
+PT0229,52.0,Female,Post-Op,2023-04-23,2023-04-26,No,No,Recovered
+PT0230,77.0,Male,Sepsis,2023-01-04,2023-01-14,Yes,Yes,Deceased
+PT0231,51.0,Male,Stroke,2023-02-06,2023-02-12,Yes,No,Recovered
+PT0232,68.0,Female,Trauma,2023-11-20,2023-11-25,Yes,No,Recovered
+PT0233,65.0,Male,Pneumonia,2023-01-31,2023-02-11,Yes,Yes,Recovered
+PT0234,53.0,Female,Pneumonia,2023-04-28,2023-05-03,No,No,Deceased
+PT0235,99.0,Male,Stroke,2023-02-04,2023-02-06,No,No,Recovered
+PT0236,76.0,Female,Post-Op,2023-01-17,2023-01-24,Yes,No,Recovered
+PT0237,28.0,Female,Heart Failure,2023-06-19,2023-06-23,Yes,Yes,Deceased
+PT0238,68.0,Female,Trauma,2023-02-06,2023-02-12,Yes,No,Recovered
+PT0239,53.0,Female,Sepsis,2023-09-21,2023-09-26,Yes,No,Deceased
+PT0240,80.0,Female,Heart Failure,2023-05-02,2023-05-06,No,No,Recovered
+PT0241,50.0,Male,Stroke,2023-05-23,2023-05-24,No,No,Recovered
+PT0242,62.0,Male,Post-Op,2023-12-09,2023-12-10,No,No,Recovered
+PT0243,74.0,Male,Sepsis,2023-09-06,2023-09-17,Yes,Yes,Deceased
+PT0244,80.0,Female,Post-Op,2023-04-20,2023-04-24,No,No,Recovered
+PT0245,43.0,Male,Heart Failure,2023-10-04,2023-10-08,No,No,Recovered
+PT0246,58.0,Female,Pneumonia,2023-03-09,2023-03-10,No,No,Recovered
+PT0247,56.0,Male,Sepsis,2023-10-20,2023-11-06,Yes,No,Recovered
+PT0248,53.0,Male,Post-Op,2023-10-23,2023-10-31,Yes,No,Deceased
+PT0249,96.0,Female,Sepsis,2023-08-31,2023-09-09,Yes,No,Deceased
+PT0250,72.0,Male,Pneumonia,2023-05-05,2023-05-10,Yes,Yes,Deceased
+PT0251,42.0,Male,Pneumonia,2023-08-31,2023-09-03,No,No,Recovered
+PT0252,81.0,Male,Post-Op,2023-07-28,2023-08-02,No,No,Recovered
+PT0253,99.0,Female,Stroke,2023-04-08,2023-04-10,No,No,Deceased
+PT0254,83.0,Female,Post-Op,2023-02-18,2023-02-20,Yes,No,Recovered
+PT0255,37.0,Male,Pneumonia,2023-02-19,2023-02-26,Yes,Yes,Recovered
+PT0256,56.0,Male,Stroke,2023-12-04,2023-12-07,No,No,Recovered
+PT0257,87.0,Male,Heart Failure,2023-08-09,2023-08-19,Yes,No,Recovered
+PT0258,52.0,Female,Post-Op,2023-07-01,2023-07-06,No,No,Recovered
+PT0259,72.0,Female,Trauma,2023-08-05,2023-08-16,Yes,No,Recovered
+PT0260,78.0,Male,Sepsis,2023-07-30,2023-08-12,Yes,No,Recovered
+PT0261,48.0,Male,Stroke,2023-08-28,2023-09-04,Yes,No,Recovered
+PT0262,63.0,Male,Sepsis,2023-01-28,2023-02-09,Yes,Yes,Recovered
+PT0263,18.0,Female,Heart Failure,2023-12-11,2023-12-21,Yes,No,Recovered
+PT0264,46.0,Female,Pneumonia,2023-12-01,2023-12-04,No,No,Recovered
+PT0265,60.0,Male,Pneumonia,2023-11-27,2023-12-01,No,No,Recovered
+PT0266,42.0,Male,Pneumonia,2023-02-20,2023-03-01,Yes,Yes,Recovered
+PT0267,94.0,Male,Stroke,2023-02-01,2023-02-06,No,No,Recovered
+PT0268,39.0,Female,Pneumonia,2023-07-26,2023-07-30,No,No,Recovered
+PT0269,57.0,Male,Stroke,2023-06-23,2023-06-26,Yes,Yes,Deceased
+PT0270,67.0,Female,Pneumonia,2023-02-25,2023-02-26,No,No,Recovered
+PT0271,90.0,Female,Sepsis,2023-05-08,2023-05-17,Yes,No,Deceased
+PT0272,39.0,Male,Post-Op,2023-04-09,2023-04-12,Yes,No,Recovered
+PT0273,85.0,Male,Pneumonia,2023-04-08,2023-04-22,Yes,Yes,Deceased
+PT0274,65.0,Male,Pneumonia,2023-10-02,2023-10-06,No,No,Recovered
+PT0275,47.0,Female,Stroke,2023-08-18,2023-08-20,No,No,Recovered
+PT0276,73.0,Female,Pneumonia,2023-03-13,2023-03-17,No,No,Recovered
+PT0277,68.0,Female,Sepsis,2023-08-05,2023-08-16,Yes,Yes,Recovered
+PT0278,54.0,Male,Pneumonia,2023-04-04,2023-04-08,No,No,Recovered
+PT0279,66.0,Male,Trauma,2023-05-23,2023-05-28,Yes,No,Recovered
+PT0280,58.0,Female,Stroke,2023-08-25,2023-08-29,No,No,Recovered
+PT0281,67.0,Female,Stroke,2023-05-08,2023-05-16,Yes,No,Deceased
+PT0282,76.0,Male,Stroke,2023-02-08,,Yes,No,Recovered
+PT0283,93.0,Female,Sepsis,2023-08-15,2023-08-28,Yes,No,Recovered
+PT0284,42.0,Female,Pneumonia,2023-10-09,2023-10-12,No,No,Recovered
+PT0285,99.0,Female,Post-Op,2023-02-20,2023-02-26,Yes,No,Recovered
+PT0286,29.0,Female,Sepsis,2023-01-26,2023-01-29,No,No,Recovered
+PT0287,62.0,Female,Pneumonia,2023-11-30,2023-12-06,Yes,Yes,Deceased
+PT0288,75.0,Female,Pneumonia,2023-10-04,2023-10-16,Yes,Yes,Deceased
+PT0289,70.0,Male,Pneumonia,2023-01-08,2023-01-16,Yes,Yes,Recovered
+PT0290,53.0,Male,Trauma,2023-02-17,2023-02-21,Yes,No,Recovered
+PT0291,61.0,Female,Sepsis,2023-05-02,2023-05-08,Yes,No,Recovered
+PT0292,56.0,Male,Heart Failure,2023-03-27,2023-03-29,Yes,No,Recovered
+PT0293,54.0,Male,Sepsis,2023-07-28,2023-08-05,Yes,Yes,Recovered
+PT0294,80.0,Male,Trauma,2023-09-06,2023-09-14,Yes,No,Recovered
+PT0295,71.0,Male,Sepsis,2023-09-04,2023-09-18,Yes,Yes,Recovered
+PT0296,52.0,Female,Pneumonia,2023-04-20,2023-04-22,No,No,Recovered
+PT0297,81.0,Female,Stroke,2023-07-25,2023-08-04,Yes,No,Deceased
+PT0298,70.0,Male,Stroke,2023-01-31,2023-02-01,No,No,Recovered
+PT0299,79.0,Male,Pneumonia,2023-03-26,2023-04-11,Yes,Yes,Deceased
+PT0300,76.0,Male,Pneumonia,2023-07-14,2023-07-26,Yes,Yes,Deceased
+PT0301,50.0,Female,Pneumonia,2023-01-02,2023-01-07,No,No,Deceased
+PT0302,54.0,Female,Pneumonia,2023-07-19,2023-07-22,No,No,Recovered
+PT0303,78.0,Male,Pneumonia,2023-05-16,2023-05-27,Yes,Yes,Recovered
+PT0304,75.0,Female,Heart Failure,2023-08-21,2023-08-30,Yes,No,Recovered
+PT0305,64.0,Female,Pneumonia,2023-05-27,2023-06-07,Yes,Yes,Deceased
+PT0306,67.0,Female,Pneumonia,2023-08-05,2023-08-09,No,No,Recovered
+PT0307,87.0,Female,Stroke,2023-12-23,2023-12-26,Yes,No,Recovered
+PT0308,54.0,Male,Trauma,2023-10-12,2023-10-16,Yes,No,Deceased
+PT0309,74.0,Female,Stroke,2023-12-05,2023-12-10,No,No,Recovered
+PT0310,61.0,Male,Sepsis,2023-09-07,2023-09-17,Yes,Yes,Deceased
+PT0311,61.0,Female,Sepsis,2023-03-21,2023-03-26,Yes,Yes,Recovered
+PT0312,84.0,Female,Trauma,2023-04-08,2023-04-12,Yes,No,Recovered
+PT0313,79.0,Female,Pneumonia,2023-06-01,2023-06-09,Yes,Yes,Recovered
+PT0314,79.0,Female,Sepsis,2023-04-22,2023-05-09,Yes,Yes,Recovered
+PT0315,88.0,Male,Heart Failure,2023-01-30,2023-02-08,Yes,No,Recovered
+PT0316,65.0,Male,Stroke,2023-10-24,2023-10-29,Yes,No,Recovered
+PT0317,77.0,Female,Stroke,2023-10-05,2023-10-09,No,No,Recovered
+PT0318,59.0,Female,Pneumonia,2023-02-01,2023-02-06,Yes,Yes,Deceased
+PT0319,70.0,Male,Sepsis,2023-06-10,2023-06-14,Yes,No,Deceased
+PT0320,62.0,Male,Trauma,2023-01-30,2023-02-03,Yes,No,Recovered
+PT0321,66.0,Male,Pneumonia,2023-01-26,2023-01-31,No,No,Recovered
+PT0322,75.0,Female,Stroke,2023-10-27,2023-10-30,No,No,Recovered
+PT0323,50.0,Female,Stroke,2023-09-02,2023-09-03,No,No,Deceased
+PT0324,99.0,Male,Stroke,2023-09-15,,No,No,Recovered
+PT0325,46.0,Male,Pneumonia,2023-09-29,2023-10-08,Yes,Yes,Deceased
+PT0326,43.0,Female,Pneumonia,2023-03-22,2023-03-24,No,No,Recovered
+PT0327,85.0,Female,Heart Failure,2023-01-30,2023-02-03,No,No,Recovered
+PT0328,79.0,Male,Post-Op,2023-09-18,2023-09-23,No,No,Recovered
+PT0329,76.0,Female,Trauma,2023-02-11,2023-02-22,Yes,No,Recovered
+PT0330,76.0,Male,Sepsis,2023-04-06,2023-04-18,Yes,Yes,Recovered
+PT0331,64.0,Male,Sepsis,2023-02-05,2023-02-18,Yes,Yes,Recovered
+PT0332,48.0,Female,Trauma,2023-11-01,2023-11-05,Yes,No,Recovered
+PT0333,66.0,Female,Stroke,2023-02-04,2023-02-12,Yes,No,Recovered
+PT0334,52.0,Female,Post-Op,2023-12-12,2023-12-15,No,No,Recovered
+PT0335,82.0,Female,Pneumonia,2023-05-01,2023-05-05,Yes,Yes,Recovered
+PT0336,62.0,Female,Heart Failure,2023-07-26,2023-07-29,Yes,No,Recovered
+PT0337,50.0,Male,Stroke,2023-03-03,2023-03-06,No,No,Recovered
+PT0338,59.0,Male,Stroke,2023-10-19,2023-10-22,No,No,Recovered
+PT0339,72.0,Male,Pneumonia,2023-05-07,2023-05-10,No,No,Recovered
+PT0340,54.0,Male,Sepsis,2023-10-24,2023-11-03,Yes,Yes,Deceased
+PT0341,50.0,Female,Heart Failure,2023-11-01,2023-11-07,Yes,No,Recovered
+PT0342,69.0,Female,Pneumonia,2023-01-21,2023-01-23,No,No,Recovered
+PT0343,69.0,Male,Heart Failure,2023-11-14,2023-11-16,No,No,Deceased
+PT0344,55.0,Male,Trauma,2023-02-11,2023-02-21,Yes,No,Recovered
+PT0345,56.0,Female,Pneumonia,2023-08-03,2023-08-07,No,No,Recovered
+PT0346,69.0,Male,Post-Op,2023-12-03,2023-12-04,No,No,Recovered
+PT0347,38.0,Female,Sepsis,2023-10-26,2023-11-04,Yes,Yes,Recovered
+PT0348,39.0,Female,Stroke,2023-10-17,2023-10-23,Yes,No,Recovered
+PT0349,52.0,Female,Trauma,2023-09-25,2023-09-29,Yes,No,Recovered
+PT0350,61.0,Male,Sepsis,2023-06-11,2023-06-19,Yes,No,Recovered
+PT0351,70.0,Male,Sepsis,2023-05-14,2023-05-24,Yes,Yes,Recovered
+PT0352,91.0,Female,Pneumonia,2023-04-15,2023-04-30,Yes,Yes,Deceased
+PT0353,80.0,Female,Sepsis,2023-12-09,2023-12-28,Yes,Yes,Deceased
+PT0354,62.0,Male,Stroke,2023-06-10,2023-06-14,No,No,Recovered
+PT0355,64.0,Female,Trauma,2023-05-03,2023-05-07,Yes,No,Recovered
+PT0356,46.0,Male,Pneumonia,2023-05-16,2023-05-18,No,No,Recovered
+PT0357,64.0,Female,Pneumonia,2023-07-22,2023-07-25,No,No,Recovered
+PT0358,59.0,Male,Pneumonia,2023-03-09,2023-03-15,Yes,Yes,Recovered
+PT0359,70.0,Female,Stroke,2023-12-10,2023-12-17,Yes,No,Recovered
+PT0360,50.0,Male,Sepsis,2023-11-27,2023-12-09,Yes,Yes,Recovered
+PT0361,74.0,Male,Heart Failure,2023-06-03,2023-06-08,No,No,Recovered
+PT0362,92.0,Male,Stroke,2023-08-23,2023-08-24,No,No,Deceased
+PT0363,63.0,Male,Stroke,2023-06-11,2023-06-15,Yes,No,Recovered
+PT0364,72.0,Female,Pneumonia,2023-02-07,2023-02-09,No,No,Recovered
+PT0365,77.0,Female,Stroke,2023-01-05,2023-01-15,Yes,No,Recovered
+PT0366,57.0,Male,Sepsis,2023-08-23,2023-09-06,Yes,No,Recovered
+PT0367,69.0,Male,Sepsis,2023-11-15,2023-11-24,Yes,No,Recovered
+PT0368,65.0,Female,Post-Op,2023-10-16,2023-10-18,Yes,No,Recovered
+PT0369,66.0,Female,Stroke,2023-02-21,2023-02-24,No,No,Recovered
+PT0370,51.0,Female,Sepsis,2023-02-07,2023-02-19,Yes,Yes,Recovered
+PT0371,65.0,Male,Pneumonia,2023-10-03,2023-10-10,Yes,Yes,Recovered
+PT0372,73.0,Male,Pneumonia,2023-04-20,2023-04-24,No,No,Recovered
+PT0373,91.0,Female,Pneumonia,2023-09-17,2023-09-30,Yes,Yes,Deceased
+PT0374,82.0,Male,Pneumonia,2023-05-16,2023-05-20,No,No,Deceased
+PT0375,99.0,Female,Sepsis,2023-03-09,2023-03-21,Yes,No,Recovered
+PT0376,51.0,Male,Heart Failure,2023-06-28,2023-07-01,No,No,Recovered
+PT0377,80.0,Female,Stroke,2023-02-05,2023-02-07,No,No,Recovered
+PT0378,68.0,Male,Stroke,2023-05-06,2023-05-11,No,No,Recovered
+PT0379,99.0,Female,Stroke,2023-07-09,2023-07-11,Yes,No,Recovered
+PT0380,50.0,Male,Sepsis,2023-05-26,2023-05-29,No,No,Recovered
+PT0381,49.0,Female,Trauma,2023-03-22,2023-03-29,Yes,No,Recovered
+PT0382,54.0,Male,Post-Op,2023-08-13,2023-08-14,No,No,Recovered
+PT0383,26.0,Female,Post-Op,2023-10-06,2023-10-09,No,No,Recovered
+PT0384,55.0,Female,Post-Op,2023-12-27,2024-01-02,Yes,No,Recovered
+PT0385,51.0,Female,Trauma,2023-06-04,2023-06-11,Yes,No,Recovered
+PT0386,67.0,Female,Heart Failure,2023-11-10,2023-11-15,No,No,Recovered
+PT0387,71.0,Female,Pneumonia,2023-12-01,2023-12-09,Yes,Yes,Recovered
+PT0388,98.0,Female,Stroke,2023-09-28,2023-10-05,Yes,No,Deceased
+PT0389,82.0,Male,Stroke,2023-01-05,2023-01-07,No,No,Recovered
+PT0390,54.0,Female,Stroke,2023-12-08,2023-12-12,No,No,Deceased
+PT0391,48.0,Male,Heart Failure,2023-10-11,2023-10-22,Yes,No,Recovered
+PT0392,73.0,Male,Sepsis,2023-06-03,2023-06-09,Yes,Yes,Deceased
+PT0393,41.0,Male,Pneumonia,2023-12-06,2023-12-07,No,No,Recovered
+PT0394,97.0,Male,Trauma,2023-02-23,2023-02-27,Yes,No,Recovered
+PT0395,86.0,Female,Heart Failure,2023-03-10,2023-03-13,No,No,Recovered
+PT0396,56.0,Female,Heart Failure,2023-05-16,2023-05-18,No,No,Recovered
+PT0397,34.0,Female,Pneumonia,2023-03-01,2023-03-03,No,No,Recovered
+PT0398,89.0,Male,Pneumonia,2023-02-24,2023-03-03,Yes,Yes,Deceased
+PT0399,62.0,Male,Post-Op,2023-10-11,2023-10-14,No,No,Recovered
+PT0400,87.0,Male,Stroke,2023-03-21,2023-03-28,Yes,No,Recovered
+PT0401,36.0,Male,Post-Op,2023-05-20,2023-05-21,No,No,Recovered
+PT0402,54.0,Male,Heart Failure,2023-05-25,2023-05-26,No,No,Recovered
+PT0403,65.0,Male,Stroke,2023-11-06,2023-11-10,No,No,Recovered
+PT0404,65.0,Male,Pneumonia,2023-04-18,2023-04-22,No,No,Deceased
+PT0405,56.0,Female,Stroke,2023-06-25,2023-06-30,Yes,No,Recovered
+PT0406,76.0,Female,Pneumonia,2023-04-15,2023-04-17,No,No,Deceased
+PT0407,45.0,Female,Pneumonia,2023-12-18,2023-12-22,No,No,Recovered
+PT0408,62.0,Female,Stroke,2023-11-21,2023-11-26,No,No,Recovered
+PT0409,67.0,Female,Trauma,2023-05-16,,Yes,No,Recovered
+PT0410,74.0,Male,Sepsis,2023-09-16,2023-09-30,Yes,Yes,Recovered
+PT0411,77.0,Female,Post-Op,2023-09-08,2023-09-13,No,No,Recovered
+PT0412,44.0,Female,Pneumonia,2023-05-09,2023-05-19,Yes,Yes,Recovered
+PT0413,37.0,Male,Pneumonia,2023-01-27,2023-02-02,Yes,Yes,Recovered
+PT0414,87.0,Male,Sepsis,2023-02-17,2023-02-28,Yes,Yes,Deceased
+PT0415,70.0,Female,Pneumonia,2023-11-21,2023-11-22,No,No,Recovered
+PT0416,51.0,Male,Heart Failure,2023-08-05,2023-08-09,No,No,Recovered
+PT0417,92.0,Female,Sepsis,2023-05-22,2023-05-29,Yes,Yes,Recovered
+PT0418,67.0,Female,Heart Failure,2023-01-23,2023-01-27,No,No,Recovered
+PT0419,86.0,Male,Trauma,2023-01-02,2023-01-07,Yes,No,Recovered
+PT0420,66.0,Male,Sepsis,2023-06-20,2023-06-27,Yes,No,Recovered
+PT0421,99.0,Male,Post-Op,2023-03-08,2023-03-18,Yes,No,Recovered
+PT0422,96.0,Male,Pneumonia,2023-11-23,2023-12-02,Yes,Yes,Deceased
+PT0423,60.0,Male,Stroke,2023-05-15,2023-05-21,Yes,No,Recovered
+PT0424,82.0,Female,Pneumonia,2023-03-24,2023-04-08,Yes,Yes,Recovered
+PT0425,76.0,Male,Sepsis,2023-08-15,2023-08-31,Yes,No,Recovered
+PT0426,89.0,Male,Sepsis,2023-10-10,2023-10-25,Yes,Yes,Deceased
+PT0427,47.0,Male,Sepsis,2023-08-07,2023-08-14,Yes,Yes,Recovered
+PT0428,77.0,Female,Sepsis,2023-10-15,2023-10-26,Yes,Yes,Recovered
+PT0429,84.0,Male,Stroke,2023-01-05,2023-01-11,Yes,Yes,Recovered
+PT0430,33.0,Male,Post-Op,2023-02-27,2023-03-02,No,No,Recovered
+PT0431,43.0,Female,Post-Op,2023-02-08,2023-02-11,Yes,No,Recovered
+PT0432,28.0,Female,Stroke,2023-12-20,2023-12-25,No,No,Recovered
+PT0433,60.0,Male,Sepsis,2023-03-18,2023-03-30,Yes,No,Deceased
+PT0434,77.0,Female,Pneumonia,2023-10-07,2023-10-16,Yes,Yes,Recovered
+PT0435,92.0,Male,Pneumonia,2023-01-19,2023-01-27,Yes,Yes,Deceased
+PT0436,66.0,Male,Pneumonia,2023-07-09,2023-07-13,No,No,Recovered
+PT0437,94.0,Male,Heart Failure,2023-10-26,2023-10-27,No,No,Recovered
+PT0438,40.0,Male,Heart Failure,2023-10-10,2023-10-12,No,No,Recovered
+PT0439,34.0,Female,Pneumonia,2023-03-17,2023-03-21,No,No,Recovered
+PT0440,64.0,Male,Pneumonia,2023-08-09,2023-08-21,Yes,Yes,Recovered
+PT0441,71.0,Male,Post-Op,2023-03-07,2023-03-12,Yes,No,Recovered
+PT0442,64.0,Female,Post-Op,2023-01-22,2023-01-28,Yes,No,Recovered
+PT0443,27.0,Female,Pneumonia,2023-06-07,2023-06-14,Yes,Yes,Recovered
+PT0444,63.0,Male,Trauma,2023-07-06,2023-07-13,Yes,No,Recovered
+PT0445,41.0,Female,Trauma,2023-01-21,2023-01-27,Yes,No,Recovered
+PT0446,77.0,Male,Pneumonia,2023-07-03,2023-07-13,Yes,Yes,Recovered
+PT0447,71.0,Female,Pneumonia,2023-04-18,2023-04-20,No,No,Recovered
+PT0448,48.0,Female,Heart Failure,2023-12-16,2023-12-19,No,No,Deceased
+PT0449,55.0,Female,Trauma,2023-05-08,2023-05-14,Yes,Yes,Recovered
+PT0450,45.0,Male,Post-Op,2023-12-08,2023-12-10,Yes,No,Recovered
+PT0451,63.0,Male,Sepsis,2023-02-22,2023-03-03,Yes,No,Recovered
+PT0452,82.0,Male,Pneumonia,2023-07-01,2023-07-10,Yes,Yes,Deceased
+PT0453,47.0,Male,Heart Failure,2023-10-14,2023-10-20,Yes,No,Recovered
+PT0454,74.0,Male,Heart Failure,2023-07-28,2023-08-11,Yes,No,Recovered
+PT0455,55.0,Female,Sepsis,2023-11-14,2023-11-24,Yes,No,Recovered
+PT0456,50.0,Male,Post-Op,2023-03-21,2023-03-25,Yes,No,Recovered
+PT0457,63.0,Male,Stroke,2023-05-02,2023-05-05,No,No,Recovered
+PT0458,46.0,Female,Post-Op,2023-03-25,2023-03-27,No,No,Recovered
+PT0459,55.0,Male,Post-Op,2023-04-01,2023-04-03,No,No,Recovered
+PT0460,43.0,Female,Stroke,2023-07-31,2023-08-05,Yes,Yes,Recovered
+PT0461,99.0,Male,Pneumonia,2023-01-13,2023-01-19,Yes,Yes,Recovered
+PT0462,65.0,Male,Stroke,2023-04-02,2023-04-05,No,No,Recovered
+PT0463,52.0,Male,Sepsis,2023-06-20,2023-07-03,Yes,Yes,Deceased
+PT0464,68.0,Male,Stroke,2023-07-30,2023-08-03,Yes,No,Recovered
+PT0465,62.0,Female,Sepsis,2023-12-09,2023-12-19,Yes,Yes,Recovered
+PT0466,61.0,Male,Stroke,2023-05-08,2023-05-10,No,No,Recovered
+PT0467,76.0,Male,Pneumonia,2023-05-17,2023-05-24,Yes,Yes,Recovered
+PT0468,78.0,Male,Sepsis,2023-03-23,2023-03-31,Yes,No,Recovered
+PT0469,55.0,Male,Sepsis,2023-12-26,2024-01-05,Yes,Yes,Recovered
+PT0470,54.0,Female,Sepsis,2023-02-25,2023-03-05,Yes,Yes,Recovered
+PT0471,60.0,Male,Stroke,2023-07-15,2023-07-21,Yes,No,Recovered
+PT0472,23.0,Female,Stroke,2023-01-20,2023-01-29,Yes,No,Deceased
+PT0473,37.0,Female,Heart Failure,2023-08-29,2023-09-05,Yes,No,Recovered
+PT0474,89.0,Female,Sepsis,2023-04-24,2023-05-05,Yes,Yes,Deceased
+PT0475,94.0,Female,Sepsis,2023-04-13,2023-04-26,Yes,Yes,Deceased
+PT0476,60.0,Male,Sepsis,2023-08-24,2023-09-06,Yes,No,Recovered
+PT0477,75.0,Male,Sepsis,2023-06-29,2023-07-09,Yes,No,Recovered
+PT0478,70.0,Male,Post-Op,2023-06-06,2023-06-09,Yes,No,Recovered
+PT0479,99.0,Female,Pneumonia,2023-04-27,2023-05-10,Yes,Yes,Recovered
+PT0480,85.0,Female,Pneumonia,2023-04-25,2023-04-29,Yes,Yes,Deceased
+PT0481,62.0,Male,Sepsis,2023-01-13,2023-01-22,Yes,Yes,Deceased
+PT0482,47.0,Female,Pneumonia,2023-12-04,2023-12-08,No,No,Recovered
+PT0483,36.0,Male,Heart Failure,2023-04-09,2023-04-12,No,No,Recovered
+PT0484,68.0,Female,Stroke,2023-07-24,2023-07-27,No,No,Deceased
+PT0485,51.0,Male,Pneumonia,2023-06-18,2023-06-23,No,No,Recovered
+PT0486,39.0,Female,Sepsis,2023-05-23,2023-05-24,No,No,Deceased
+PT0487,53.0,Female,Pneumonia,2023-02-05,2023-02-17,Yes,Yes,Recovered
+PT0488,45.0,Male,Pneumonia,2023-05-23,2023-06-02,Yes,Yes,Deceased
+PT0489,95.0,Male,Pneumonia,2023-06-29,2023-07-10,Yes,Yes,Deceased
+PT0490,80.0,Male,Trauma,2023-11-25,2023-11-30,Yes,No,Recovered
+PT0491,64.0,Male,Stroke,2023-09-18,2023-09-22,No,No,Recovered
+PT0492,91.0,Male,Heart Failure,2023-07-24,2023-08-01,Yes,No,Recovered
+PT0493,66.0,Female,Pneumonia,2023-12-14,2023-12-15,No,No,Recovered
+PT0494,49.0,Female,Pneumonia,2023-10-02,2023-10-03,No,No,Recovered
+PT0495,92.0,Male,Heart Failure,2023-06-19,2023-06-25,Yes,No,Recovered
+PT0496,74.0,Male,Stroke,2023-01-15,2023-01-23,Yes,No,Recovered
+PT0497,46.0,Female,Stroke,2023-03-01,2023-03-02,No,No,Recovered
+PT0498,61.0,Female,Sepsis,2023-05-14,2023-05-15,No,No,Recovered
+PT0499,49.0,Male,Heart Failure,2023-04-02,2023-04-09,Yes,No,Recovered
+PT0500,40.0,Female,Pneumonia,2023-10-25,2023-10-30,No,No,Recovered
+PT0501,81.0,Male,Post-Op,2023-05-16,2023-05-29,Yes,No,Recovered
+PT0502,99.0,Male,Stroke,2023-01-20,2023-01-24,No,No,Deceased
+PT0503,39.0,Male,Heart Failure,2023-02-25,2023-03-01,No,No,Recovered
+PT0504,75.0,Male,Sepsis,2023-11-02,2023-11-14,Yes,Yes,Deceased
+PT0505,53.0,Male,Stroke,2023-08-11,2023-08-16,No,No,Recovered
+PT0506,56.0,Female,Sepsis,2023-06-26,2023-07-03,Yes,No,Recovered
+PT0507,54.0,Female,Pneumonia,2023-06-10,2023-06-14,No,No,Recovered
+PT0508,49.0,Female,Sepsis,2023-08-12,2023-08-22,Yes,No,Recovered
+PT0509,65.0,Male,Stroke,2023-11-07,2023-11-09,No,No,Recovered
+PT0510,50.0,Male,Pneumonia,2023-09-19,2023-09-27,Yes,Yes,Recovered
+PT0511,69.0,Female,Pneumonia,2023-03-01,2023-03-11,Yes,Yes,Recovered
+PT0512,64.0,Male,Post-Op,2023-07-17,2023-07-21,No,No,Recovered
+PT0513,60.0,Male,Pneumonia,2023-10-23,2023-10-31,Yes,Yes,Recovered
+PT0514,48.0,Male,Heart Failure,2023-04-08,2023-04-10,No,No,Recovered
+PT0515,54.0,Female,Pneumonia,2023-05-11,2023-05-12,No,No,Recovered
+PT0516,78.0,Male,Sepsis,2023-01-23,2023-02-07,Yes,No,Recovered
+PT0517,74.0,Male,Post-Op,2023-08-12,2023-08-13,No,No,Recovered
+PT0518,47.0,Female,Sepsis,2023-01-01,2023-01-09,Yes,Yes,Recovered
+PT0519,66.0,Male,Heart Failure,2023-09-24,2023-09-26,Yes,No,Recovered
+PT0520,78.0,Male,Heart Failure,2023-10-03,2023-10-10,Yes,No,Recovered
+PT0521,34.0,Male,Stroke,2023-12-18,2023-12-20,No,No,Recovered
+PT0522,74.0,Male,Stroke,2023-12-10,2023-12-11,No,No,Deceased
+PT0523,53.0,Female,Pneumonia,2023-04-11,2023-04-13,No,No,Recovered
+PT0524,75.0,Male,Sepsis,2023-07-06,2023-07-10,No,No,Recovered
+PT0525,51.0,Male,Stroke,2023-08-09,2023-08-14,Yes,No,Recovered
+PT0526,32.0,Female,Heart Failure,2023-02-05,2023-02-10,No,No,Recovered
+PT0527,35.0,Female,Post-Op,2023-12-07,2023-12-12,No,No,Recovered
+PT0528,65.0,Female,Post-Op,2023-06-19,2023-06-24,No,No,Recovered
+PT0529,69.0,Male,Post-Op,2023-11-16,2023-11-19,Yes,No,Recovered
+PT0530,48.0,Male,Heart Failure,2023-06-10,2023-06-14,Yes,No,Recovered
+PT0531,76.0,Female,Pneumonia,2023-12-06,2023-12-09,No,No,Recovered
+PT0532,35.0,Female,Post-Op,2023-03-05,2023-03-08,No,No,Recovered
+PT0533,63.0,Male,Heart Failure,2023-06-03,2023-06-09,Yes,No,Recovered
+PT0534,43.0,Male,Sepsis,2023-09-17,2023-10-01,Yes,Yes,Recovered
+PT0535,53.0,Male,Post-Op,2023-06-08,2023-06-11,No,No,Recovered
+PT0536,65.0,Female,Post-Op,2023-12-08,2023-12-13,No,No,Recovered
+PT0537,49.0,Male,Heart Failure,2023-07-29,2023-07-31,Yes,No,Recovered
+PT0538,58.0,Male,Sepsis,2023-06-17,2023-06-26,Yes,No,Recovered
+PT0539,83.0,Male,Pneumonia,2023-07-26,2023-08-02,Yes,Yes,Recovered
+PT0540,54.0,Female,Post-Op,2023-12-23,2023-12-29,Yes,No,Recovered
+PT0541,80.0,Female,Trauma,2023-06-01,2023-06-08,Yes,No,Recovered
+PT0542,44.0,Male,Pneumonia,2023-10-11,2023-10-16,No,No,Deceased
+PT0543,74.0,Female,Sepsis,2023-03-07,2023-03-27,Yes,Yes,Recovered
+PT0544,90.0,Female,Post-Op,2023-04-09,2023-04-12,No,No,Recovered
+PT0545,20.0,Male,Pneumonia,2023-08-04,2023-08-07,No,No,Recovered
+PT0546,50.0,Male,Heart Failure,2023-12-07,2023-12-12,No,No,Recovered
+PT0547,75.0,Male,Trauma,2023-07-14,2023-07-21,Yes,No,Recovered
+PT0548,61.0,Female,Sepsis,2023-12-13,2023-12-20,Yes,No,Recovered
+PT0549,71.0,Female,Stroke,2023-03-31,2023-04-04,Yes,No,Recovered
+PT0550,54.0,Female,Sepsis,2023-11-12,2023-11-22,Yes,Yes,Deceased
+PT0551,66.0,Female,Pneumonia,2023-10-19,2023-10-25,Yes,Yes,Recovered
+PT0552,62.0,Male,Post-Op,2023-06-04,2023-06-13,Yes,No,Recovered
+PT0553,86.0,Female,Pneumonia,2023-07-27,2023-07-30,No,No,Recovered
+PT0554,69.0,Male,Trauma,2023-10-08,2023-10-15,Yes,No,Recovered
+PT0555,71.0,Male,Heart Failure,2023-01-01,2023-01-04,Yes,No,Recovered
+PT0556,57.0,Female,Pneumonia,2023-06-05,2023-06-16,Yes,Yes,Deceased
+PT0557,56.0,Female,Pneumonia,2023-05-27,2023-05-28,No,No,Recovered
+PT0558,57.0,Male,Pneumonia,2023-04-18,2023-04-24,Yes,Yes,Recovered
+PT0559,72.0,Female,Pneumonia,2023-08-09,2023-08-14,No,No,Recovered
+PT0560,57.0,Female,Sepsis,2023-10-24,2023-11-05,Yes,Yes,Recovered
+PT0561,70.0,Male,Pneumonia,2023-11-07,2023-11-10,No,No,Recovered
+PT0562,99.0,Female,Heart Failure,2023-12-02,2023-12-04,No,No,Recovered
+PT0563,80.0,Male,Stroke,2023-06-14,2023-06-26,Yes,No,Recovered
+PT0564,59.0,Male,Stroke,2023-08-27,2023-08-28,No,No,Deceased
+PT0565,86.0,Male,Stroke,2023-08-15,2023-08-23,Yes,No,Deceased
+PT0566,57.0,Female,Sepsis,2023-08-15,2023-08-25,Yes,Yes,Recovered
+PT0567,28.0,Female,Pneumonia,2023-12-12,2023-12-15,No,No,Recovered
+PT0568,46.0,Male,Stroke,2023-04-20,2023-04-21,No,No,Recovered
+PT0569,31.0,Male,Heart Failure,2023-09-19,2023-09-22,No,No,Recovered
+PT0570,58.0,Female,Sepsis,2023-08-31,2023-09-14,Yes,Yes,Recovered
+PT0571,65.0,Male,Post-Op,2023-03-28,2023-03-31,Yes,No,Recovered
+PT0572,95.0,Female,Post-Op,2023-12-04,2023-12-09,Yes,No,Recovered
+PT0573,70.0,Female,Heart Failure,2023-02-13,2023-02-16,No,No,Recovered
+PT0574,61.0,Male,Sepsis,2023-05-26,2023-06-03,Yes,Yes,Deceased
+PT0575,79.0,Female,Post-Op,2023-09-21,2023-09-23,No,No,Recovered
+PT0576,25.0,Male,Heart Failure,2023-12-06,2023-12-08,No,No,Recovered
+PT0577,69.0,Female,Post-Op,2023-11-21,2023-11-23,No,No,Recovered
+PT0578,78.0,Female,Post-Op,2023-11-14,2023-11-20,Yes,No,Recovered
+PT0579,38.0,Female,Post-Op,2023-06-21,2023-06-22,No,No,Recovered
+PT0580,85.0,Male,Heart Failure,2023-02-17,2023-02-20,No,No,Recovered
+PT0581,71.0,Female,Sepsis,2023-05-01,2023-05-11,Yes,Yes,Recovered
+PT0582,57.0,Male,Stroke,2023-12-11,2023-12-20,Yes,No,Recovered
+PT0583,76.0,Male,Stroke,2023-06-08,2023-06-18,Yes,No,Recovered
+PT0584,99.0,Male,Stroke,2023-04-26,2023-05-06,Yes,No,Deceased
+PT0585,,Female,Sepsis,2023-04-12,2023-04-23,Yes,Yes,Deceased
+PT0586,69.0,Male,Sepsis,2023-03-17,2023-03-24,Yes,No,Recovered
+PT0587,56.0,Female,Post-Op,2023-01-13,2023-01-18,No,No,Recovered
+PT0588,49.0,Female,Stroke,2023-01-24,2023-01-26,No,No,Recovered
+PT0589,79.0,Male,Trauma,2023-05-06,,Yes,No,Recovered
+PT0590,49.0,Female,Post-Op,2023-09-01,2023-09-05,No,No,Recovered
+PT0591,66.0,Male,Heart Failure,2023-11-09,2023-11-14,Yes,No,Recovered
+PT0592,56.0,Female,Stroke,2023-02-07,2023-02-11,Yes,No,Recovered
+PT0593,73.0,Female,Post-Op,2023-08-22,2023-08-31,Yes,No,Recovered
+PT0594,71.0,Male,Heart Failure,2023-08-01,2023-08-06,No,No,Recovered
+PT0595,83.0,Female,Stroke,2023-11-19,2023-11-25,Yes,No,Recovered
+PT0596,55.0,Male,Sepsis,2023-10-22,2023-10-31,Yes,No,Recovered
+PT0597,60.0,Male,Heart Failure,2023-04-10,2023-04-14,Yes,No,Recovered
+PT0598,47.0,Female,Stroke,2023-12-23,2023-12-27,No,No,Recovered
+PT0599,57.0,Male,Pneumonia,2023-07-16,2023-07-24,Yes,Yes,Recovered
+PT0600,71.0,Male,Pneumonia,2023-09-11,2023-09-13,No,No,Recovered
+PT0601,78.0,Male,Pneumonia,2023-07-24,2023-07-28,No,No,Recovered
+PT0602,48.0,Female,Pneumonia,2023-05-05,2023-05-10,No,No,Recovered
+PT0603,80.0,Male,Pneumonia,2023-03-17,2023-03-20,No,No,Recovered
+PT0604,89.0,Male,Pneumonia,2023-12-02,2023-12-13,Yes,Yes,Deceased
+PT0605,72.0,Female,Trauma,2023-12-19,2024-01-01,Yes,No,Recovered
+PT0606,98.0,Female,Heart Failure,2023-01-03,2023-01-08,No,No,Recovered
+PT0607,51.0,Male,Sepsis,2023-02-24,2023-03-08,Yes,No,Recovered
+PT0608,42.0,Male,Sepsis,2023-08-06,2023-08-17,Yes,Yes,Deceased
+PT0609,32.0,Male,Stroke,2023-04-23,2023-04-27,No,No,Recovered
+PT0610,91.0,Male,Pneumonia,2023-04-01,2023-04-03,No,No,Recovered
+PT0611,76.0,Male,Post-Op,2023-12-23,2023-12-26,No,No,Recovered
+PT0612,63.0,Female,Stroke,2023-09-23,2023-09-28,No,No,Recovered
+PT0613,70.0,Female,Post-Op,2023-08-26,2023-08-30,No,No,Recovered
+PT0614,44.0,Female,Pneumonia,2023-01-26,2023-02-04,Yes,Yes,Recovered
+PT0615,99.0,Male,Stroke,2023-10-13,2023-10-16,No,No,Deceased
+PT0616,67.0,Female,Pneumonia,2023-05-08,2023-05-17,Yes,Yes,Recovered
+PT0617,66.0,Male,Trauma,2023-03-04,2023-03-11,Yes,No,Deceased
+PT0618,78.0,Female,Stroke,2023-08-22,2023-08-27,No,No,Deceased
+PT0619,73.0,Female,Pneumonia,2023-03-10,2023-03-22,Yes,Yes,Deceased
+PT0620,69.0,Male,Pneumonia,2023-08-26,2023-09-01,Yes,Yes,Deceased
+PT0621,50.0,Female,Sepsis,2023-12-08,2023-12-14,Yes,No,Deceased
+PT0622,73.0,Male,Stroke,2023-09-29,2023-10-04,No,No,Recovered
+PT0623,98.0,Female,Pneumonia,2023-10-14,2023-10-23,Yes,Yes,Deceased
+PT0624,89.0,Male,Heart Failure,2023-11-01,2023-11-04,No,No,Deceased
+PT0625,93.0,Male,Pneumonia,2023-06-12,2023-06-21,Yes,Yes,Deceased
+PT0626,55.0,Female,Stroke,2023-08-15,2023-08-19,No,No,Recovered
+PT0627,47.0,Male,Post-Op,2023-11-10,2023-11-13,No,No,Recovered
+PT0628,62.0,Female,Post-Op,2023-09-16,2023-09-25,Yes,No,Recovered
+PT0629,66.0,Male,Post-Op,2023-08-07,2023-08-09,Yes,No,Recovered
+PT0630,84.0,Female,Sepsis,2023-10-08,2023-10-21,Yes,Yes,Deceased
+PT0631,34.0,Female,Sepsis,2023-08-17,2023-08-18,No,No,Recovered
+PT0632,92.0,Male,Stroke,2023-03-23,2023-03-26,No,No,Deceased
+PT0633,62.0,Male,Pneumonia,2023-09-01,2023-09-02,No,No,Recovered
+PT0634,57.0,Male,Pneumonia,2023-08-19,2023-08-27,Yes,Yes,Recovered
+PT0635,46.0,Male,Sepsis,2023-05-13,2023-05-24,Yes,No,Recovered
+PT0636,35.0,Male,Pneumonia,2023-05-07,2023-05-11,No,No,Recovered
+PT0637,79.0,Female,Sepsis,2023-11-23,2023-12-12,Yes,Yes,Recovered
+PT0638,66.0,Female,Post-Op,2023-05-22,2023-05-24,No,No,Recovered
+PT0639,41.0,Female,Pneumonia,2023-09-24,2023-09-28,No,No,Recovered
+PT0640,41.0,Female,Heart Failure,2023-09-06,2023-09-09,Yes,No,Recovered
+PT0641,58.0,Female,Sepsis,2023-11-17,2023-11-23,Yes,Yes,Recovered
+PT0642,95.0,Female,Stroke,2023-05-03,2023-05-07,No,No,Recovered
+PT0643,60.0,Male,Pneumonia,2023-05-21,2023-05-24,No,No,Recovered
+PT0644,37.0,Female,Post-Op,2023-08-14,2023-08-17,Yes,No,Recovered
+PT0645,60.0,Female,Post-Op,2023-02-09,2023-02-13,No,No,Recovered
+PT0646,60.0,Female,Pneumonia,2023-05-27,2023-06-02,Yes,Yes,Deceased
+PT0647,18.0,Male,Trauma,2023-05-01,2023-05-07,Yes,No,Recovered
+PT0648,64.0,Male,Trauma,2023-05-20,2023-05-26,Yes,No,Recovered
+PT0649,60.0,Male,Post-Op,2023-06-21,2023-06-24,No,No,Recovered
+PT0650,77.0,Female,Post-Op,2023-06-13,2023-06-20,Yes,No,Recovered
+PT0651,98.0,Male,Pneumonia,2023-10-04,2023-10-13,Yes,Yes,Deceased
+PT0652,85.0,Male,Heart Failure,2023-02-11,2023-02-18,Yes,Yes,Recovered
+PT0653,60.0,Female,Sepsis,2023-03-12,2023-03-23,Yes,No,Recovered
+PT0654,45.0,Male,Sepsis,2023-03-19,2023-03-28,Yes,No,Recovered
+PT0655,99.0,Male,Trauma,2023-04-29,2023-05-02,Yes,No,Recovered
+PT0656,66.0,Male,Pneumonia,2023-07-16,2023-07-25,Yes,No,Recovered
+PT0657,65.0,Female,Stroke,2023-12-22,2023-12-23,No,No,Recovered
+PT0658,,Female,Post-Op,2023-03-20,2023-03-23,No,No,Recovered
+PT0659,68.0,Male,Post-Op,2023-04-20,2023-04-22,No,No,Recovered
+PT0660,62.0,Female,Trauma,2023-02-02,2023-02-08,Yes,No,Recovered
+PT0661,54.0,Male,Pneumonia,2023-08-01,2023-08-02,No,No,Recovered
+PT0662,55.0,Female,Sepsis,2023-07-28,2023-08-08,Yes,No,Recovered
+PT0663,64.0,Female,Pneumonia,2023-06-19,2023-06-30,Yes,Yes,Recovered
+PT0664,55.0,Female,Sepsis,2023-10-05,2023-10-13,Yes,Yes,Recovered
+PT0665,52.0,Male,Sepsis,2023-08-27,2023-09-06,Yes,Yes,Recovered
+PT0666,66.0,Female,Pneumonia,2023-08-01,2023-08-14,Yes,No,Recovered
+PT0667,60.0,Female,Post-Op,2023-02-01,2023-02-09,Yes,No,Recovered
+PT0668,92.0,Male,Heart Failure,2023-04-16,2023-04-22,Yes,No,Recovered
+PT0669,18.0,Female,Pneumonia,2023-08-04,2023-08-05,No,No,Recovered
+PT0670,84.0,Male,Stroke,2023-07-19,2023-07-20,No,No,Recovered
+PT0671,87.0,Female,Pneumonia,2023-10-27,2023-11-17,Yes,Yes,Recovered
+PT0672,27.0,Male,Sepsis,2023-12-23,2023-12-25,No,No,Recovered
+PT0673,58.0,Female,Post-Op,2023-01-11,2023-01-13,No,No,Recovered
+PT0674,58.0,Male,Stroke,2023-10-22,2023-10-27,No,No,Recovered
+PT0675,39.0,Male,Post-Op,2023-07-14,2023-07-21,Yes,No,Recovered
+PT0676,50.0,Male,Sepsis,2023-09-02,2023-09-09,Yes,Yes,Recovered
+PT0677,45.0,Male,Post-Op,2023-01-04,2023-01-08,No,No,Recovered
+PT0678,96.0,Male,Stroke,2023-06-30,2023-07-01,No,No,Deceased
+PT0679,81.0,Male,Heart Failure,2023-06-02,2023-06-09,Yes,Yes,Recovered
+PT0680,87.0,Female,Stroke,2023-07-19,2023-07-25,Yes,No,Recovered
+PT0681,77.0,Male,Post-Op,2023-08-03,2023-08-06,No,No,Deceased
+PT0682,44.0,Male,Heart Failure,2023-10-03,2023-10-04,No,No,Recovered
+PT0683,55.0,Female,Heart Failure,2023-10-07,2023-10-11,Yes,Yes,Recovered
+PT0684,73.0,Male,Trauma,2023-11-05,2023-11-12,Yes,No,Recovered
+PT0685,43.0,Female,Post-Op,2023-04-23,2023-04-27,No,No,Recovered
+PT0686,77.0,Female,Pneumonia,2023-09-07,2023-09-12,No,No,Recovered
+PT0687,60.0,Female,Stroke,2023-04-23,2023-04-28,Yes,No,Recovered
+PT0688,58.0,Female,Pneumonia,2023-05-20,2023-05-21,No,No,Recovered
+PT0689,77.0,Female,Pneumonia,2023-08-12,2023-08-22,Yes,Yes,Recovered
+PT0690,72.0,Male,Heart Failure,2023-09-06,2023-09-10,No,No,Recovered
+PT0691,58.0,Male,Trauma,2023-01-15,2023-01-22,Yes,No,Deceased
+PT0692,85.0,Male,Trauma,2023-07-19,2023-07-28,Yes,No,Recovered
+PT0693,45.0,Female,Pneumonia,2023-06-22,2023-06-23,No,No,Recovered
+PT0694,76.0,Male,Heart Failure,2023-12-09,2023-12-15,Yes,No,Recovered
+PT0695,75.0,Female,Pneumonia,2023-12-14,2023-12-19,No,No,Recovered
+PT0696,59.0,Female,Trauma,2023-07-27,2023-08-03,Yes,No,Recovered
+PT0697,70.0,Female,Trauma,2023-03-26,2023-03-30,Yes,No,Recovered
+PT0698,42.0,Male,Stroke,2023-08-28,2023-08-31,No,No,Recovered
+PT0699,81.0,Male,Post-Op,2023-03-07,2023-03-11,No,No,Deceased
+PT0700,61.0,Female,Stroke,2023-11-15,2023-11-19,Yes,No,Recovered
+PT0701,55.0,Female,Heart Failure,2023-10-01,2023-10-06,No,No,Recovered
+PT0702,83.0,Male,Sepsis,2023-01-14,2023-01-23,Yes,Yes,Deceased
+PT0703,52.0,Male,Heart Failure,2023-07-21,2023-07-26,Yes,No,Recovered
+PT0704,39.0,Female,Stroke,2023-10-31,2023-11-05,No,No,Deceased
+PT0705,36.0,Female,Stroke,2023-10-16,2023-10-20,No,No,Recovered
+PT0706,75.0,Female,Pneumonia,2023-12-06,2023-12-08,No,No,Recovered
+PT0707,41.0,Female,Trauma,2023-01-14,2023-01-17,Yes,No,Recovered
+PT0708,96.0,Female,Sepsis,2023-02-12,2023-02-27,Yes,Yes,Recovered
+PT0709,27.0,Male,Heart Failure,2023-11-26,2023-11-29,No,No,Recovered
+PT0710,95.0,Male,Stroke,2023-08-08,2023-08-13,Yes,No,Deceased
+PT0711,68.0,Male,Stroke,2023-03-11,2023-03-17,Yes,No,Deceased
+PT0712,63.0,Male,Stroke,2023-08-25,2023-08-30,No,No,Recovered
+PT0713,55.0,Female,Pneumonia,2023-04-04,2023-04-09,No,No,Recovered
+PT0714,72.0,Female,Sepsis,2023-01-26,2023-02-08,Yes,Yes,Recovered
+PT0715,64.0,Female,Stroke,2023-05-14,2023-05-21,Yes,No,Recovered
+PT0716,84.0,Male,Heart Failure,2023-07-14,2023-07-15,No,No,Recovered
+PT0717,67.0,Female,Sepsis,2023-06-17,2023-06-28,Yes,No,Recovered
+PT0718,67.0,Female,Stroke,2023-04-19,2023-04-23,No,No,Deceased
+PT0719,58.0,Female,Heart Failure,2023-08-21,2023-08-26,Yes,No,Recovered
+PT0720,63.0,Female,Stroke,2023-06-17,2023-06-21,No,No,Recovered
+PT0721,70.0,Male,Post-Op,2023-06-22,2023-06-25,No,No,Recovered
+PT0722,34.0,Male,Sepsis,2023-07-14,2023-07-21,Yes,Yes,Deceased
+PT0723,40.0,Male,Sepsis,2023-05-23,2023-06-02,Yes,No,Recovered
+PT0724,78.0,Male,Post-Op,2023-08-04,2023-08-07,No,No,Recovered
+PT0725,68.0,Male,Stroke,2023-05-10,2023-05-11,No,No,Recovered
+PT0726,61.0,Female,Stroke,2023-02-11,2023-02-15,Yes,No,Deceased
+PT0727,65.0,Female,Post-Op,2023-08-29,2023-09-03,Yes,No,Recovered
+PT0728,71.0,Female,Post-Op,2023-01-10,2023-01-11,No,No,Recovered
+PT0729,55.0,Female,Trauma,2023-10-04,2023-10-12,Yes,Yes,Recovered
+PT0730,50.0,Male,Heart Failure,2023-01-27,2023-01-30,No,No,Recovered
+PT0731,68.0,Female,Heart Failure,2023-06-29,2023-07-01,No,No,Recovered
+PT0732,47.0,Male,Pneumonia,2023-04-25,2023-04-26,No,No,Recovered
+PT0733,72.0,Male,Sepsis,2023-11-29,2023-12-09,Yes,Yes,Recovered
+PT0734,34.0,Male,Heart Failure,2023-02-05,2023-02-11,Yes,No,Recovered
+PT0735,83.0,Male,Pneumonia,2023-11-30,2023-12-03,No,No,Recovered
+PT0736,73.0,Male,Trauma,2023-01-21,2023-01-26,Yes,No,Recovered
+PT0737,69.0,Male,Heart Failure,2023-01-16,2023-01-20,No,No,Deceased
+PT0738,82.0,Male,Heart Failure,2023-05-07,2023-05-15,Yes,No,Recovered
+PT0739,94.0,Female,Pneumonia,2023-04-13,2023-04-24,Yes,Yes,Recovered
+PT0740,83.0,Male,Sepsis,2023-01-11,2023-01-21,Yes,Yes,Deceased
+PT0741,31.0,Male,Sepsis,2023-11-15,2023-11-18,Yes,Yes,Recovered
+PT0742,41.0,Male,Pneumonia,2023-03-20,2023-03-24,No,No,Recovered
+PT0743,53.0,Female,Sepsis,2023-05-03,2023-05-09,Yes,No,Deceased
+PT0744,65.0,Male,Stroke,2023-03-06,2023-03-10,Yes,Yes,Deceased
+PT0745,74.0,Male,Post-Op,2023-08-31,2023-09-07,Yes,No,Recovered
+PT0746,51.0,Male,Post-Op,2023-12-09,2023-12-10,No,No,Recovered
+PT0747,68.0,Male,Stroke,2023-02-28,2023-03-05,Yes,No,Recovered
+PT0748,51.0,Male,Pneumonia,2023-10-16,2023-10-17,No,No,Recovered
+PT0749,53.0,Male,Post-Op,2023-04-22,2023-04-25,No,No,Recovered
+PT0750,39.0,Male,Post-Op,2023-08-27,2023-08-30,No,No,Recovered
+PT0751,48.0,Male,Sepsis,2023-12-25,2024-01-06,Yes,Yes,Deceased
+PT0752,40.0,Male,Stroke,2023-05-12,2023-05-16,No,No,Recovered
+PT0753,47.0,Female,Pneumonia,2023-07-08,2023-07-21,Yes,Yes,Recovered
+PT0754,83.0,Female,Post-Op,2023-03-27,2023-04-07,Yes,No,Recovered
+PT0755,47.0,Male,Trauma,2023-11-07,2023-11-11,Yes,No,Recovered
+PT0756,99.0,Male,Sepsis,2023-11-07,2023-11-14,Yes,Yes,Recovered
+PT0757,73.0,Female,Post-Op,2023-02-28,2023-03-06,Yes,Yes,Recovered
+PT0758,68.0,Male,Stroke,2023-03-25,2023-03-30,Yes,No,Recovered
+PT0759,49.0,Male,Trauma,2023-06-09,2023-06-13,Yes,No,Recovered
+PT0760,77.0,Female,Heart Failure,2023-02-25,2023-03-12,Yes,No,Recovered
+PT0761,54.0,Male,Post-Op,2023-10-24,2023-10-27,No,No,Recovered
+PT0762,67.0,Male,Sepsis,2023-01-14,2023-01-27,Yes,Yes,Recovered
+PT0763,99.0,Male,Pneumonia,2023-06-09,2023-06-16,Yes,Yes,Deceased
+PT0764,63.0,Female,Sepsis,2023-10-22,2023-10-29,Yes,No,Recovered
+PT0765,85.0,Male,Trauma,2023-12-13,2023-12-20,Yes,No,Deceased
+PT0766,52.0,Female,Post-Op,2023-07-12,2023-07-16,No,No,Recovered
+PT0767,64.0,Female,Post-Op,2023-07-23,2023-07-27,No,No,Recovered
+PT0768,96.0,Male,Trauma,2023-04-12,2023-04-23,Yes,Yes,Recovered
+PT0769,53.0,Male,Sepsis,2023-02-08,2023-02-20,Yes,Yes,Recovered
+PT0770,97.0,Male,Pneumonia,2023-10-31,2023-11-02,No,No,Recovered
+PT0771,77.0,Male,Sepsis,2023-12-20,2024-01-06,Yes,Yes,Recovered
+PT0772,54.0,Male,Pneumonia,2023-11-18,2023-11-22,No,No,Recovered
+PT0773,76.0,Female,Pneumonia,2023-05-05,2023-05-13,Yes,Yes,Recovered
+PT0774,82.0,Female,Heart Failure,2023-02-22,2023-03-04,Yes,No,Recovered
+PT0775,76.0,Female,Pneumonia,2023-12-23,2023-12-31,Yes,Yes,Recovered
+PT0776,36.0,Male,Sepsis,2023-06-04,2023-06-16,Yes,Yes,Recovered
+PT0777,51.0,Female,Sepsis,2023-12-17,2023-12-25,Yes,No,Recovered
+PT0778,60.0,Female,Sepsis,2023-11-04,2023-11-08,Yes,No,Recovered
+PT0779,63.0,Female,Trauma,2023-03-03,2023-03-08,Yes,No,Recovered
+PT0780,76.0,Male,Post-Op,2023-10-17,2023-10-22,No,No,Recovered
+PT0781,68.0,Female,Trauma,2023-01-22,2023-01-26,Yes,Yes,Deceased
+PT0782,40.0,Male,Pneumonia,2023-06-27,2023-07-09,Yes,Yes,Recovered
+PT0783,71.0,Male,Pneumonia,2023-09-30,2023-10-12,Yes,Yes,Recovered
+PT0784,75.0,Male,Post-Op,2023-08-08,2023-08-13,Yes,No,Recovered
+PT0785,75.0,Female,Pneumonia,2023-12-05,2023-12-06,No,No,Recovered
+PT0786,84.0,Female,Pneumonia,2023-07-09,2023-07-10,No,No,Deceased
+PT0787,80.0,Male,Pneumonia,2023-02-05,2023-02-14,Yes,No,Recovered
+PT0788,73.0,Male,Sepsis,2023-09-17,2023-09-27,Yes,Yes,Recovered
+PT0789,63.0,Male,Pneumonia,2023-11-28,2023-12-01,No,No,Recovered
+PT0790,35.0,Male,Pneumonia,2023-06-24,2023-06-28,No,No,Deceased
+PT0791,72.0,Male,Stroke,2023-01-07,2023-01-14,Yes,No,Recovered
+PT0792,68.0,Male,Sepsis,2023-08-04,2023-08-13,Yes,Yes,Recovered
+PT0793,69.0,Female,Pneumonia,2023-09-08,2023-09-10,No,No,Recovered
+PT0794,42.0,Male,Post-Op,2023-02-24,2023-03-05,Yes,No,Recovered
+PT0795,45.0,Male,Sepsis,2023-08-10,2023-08-16,Yes,Yes,Deceased
+PT0796,83.0,Male,Pneumonia,2023-07-05,2023-07-09,No,No,Recovered
+PT0797,64.0,Female,Post-Op,2023-11-22,2023-11-26,Yes,No,Recovered
+PT0798,77.0,Female,Sepsis,2023-08-24,2023-09-09,Yes,Yes,Deceased
+PT0799,65.0,Female,Sepsis,2023-03-20,2023-04-04,Yes,No,Recovered
+PT0800,65.0,Male,Heart Failure,2023-08-11,2023-08-21,Yes,Yes,Deceased
+PT0801,81.0,Female,Pneumonia,2023-04-01,2023-04-12,Yes,Yes,Deceased
+PT0802,55.0,Male,Heart Failure,2023-09-25,2023-09-26,No,No,Recovered
+PT0803,66.0,Female,Post-Op,2023-11-30,2023-12-04,Yes,No,Recovered
+PT0804,56.0,Female,Sepsis,2023-05-19,2023-05-28,Yes,Yes,Recovered
+PT0805,57.0,Female,Heart Failure,2023-11-12,2023-11-15,No,No,Recovered
+PT0806,59.0,Female,Heart Failure,2023-10-03,2023-10-08,No,No,Recovered
+PT0807,68.0,Female,Sepsis,2023-09-05,2023-09-10,Yes,No,Recovered
+PT0808,56.0,Male,Stroke,2023-08-27,2023-08-28,No,No,Deceased
+PT0809,87.0,Female,Pneumonia,2023-08-12,2023-08-21,Yes,Yes,Deceased
+PT0810,48.0,Male,Heart Failure,2023-10-31,2023-11-05,No,No,Recovered
+PT0811,61.0,Male,Sepsis,2023-05-18,2023-05-31,Yes,No,Recovered
+PT0812,57.0,Male,Heart Failure,2023-06-15,2023-06-16,No,No,Recovered
+PT0813,91.0,Male,Pneumonia,2023-05-06,2023-05-11,Yes,Yes,Recovered
+PT0814,68.0,Male,Post-Op,2023-02-14,2023-02-15,No,No,Recovered
+PT0815,83.0,Male,Sepsis,2023-05-23,2023-06-01,Yes,Yes,Deceased
+PT0816,38.0,Male,Pneumonia,2023-08-19,2023-08-29,Yes,Yes,Deceased
+PT0817,69.0,Female,Heart Failure,2023-05-05,2023-05-08,No,No,Recovered
+PT0818,81.0,Male,Stroke,2023-08-26,2023-08-30,No,No,Recovered
+PT0819,66.0,Male,Heart Failure,2023-10-19,2023-10-24,No,No,Recovered
+PT0820,84.0,Female,Stroke,2023-11-09,2023-11-14,Yes,Yes,Deceased
+PT0821,55.0,Male,Post-Op,2023-12-09,2023-12-14,No,No,Recovered
+PT0822,90.0,Female,Post-Op,2023-07-14,2023-07-23,Yes,No,Recovered
+PT0823,99.0,Female,Pneumonia,2023-06-22,2023-07-06,Yes,Yes,Deceased
+PT0824,58.0,Female,Heart Failure,2023-01-15,2023-01-19,Yes,No,Recovered
+PT0825,56.0,Female,Post-Op,2023-09-11,2023-09-16,Yes,No,Recovered
+PT0826,91.0,Male,Trauma,2023-06-16,2023-06-23,Yes,No,Recovered
+PT0827,93.0,Female,Post-Op,2023-04-04,2023-04-08,Yes,No,Recovered
+PT0828,55.0,Male,Pneumonia,2023-09-07,2023-09-12,No,No,Recovered
+PT0829,57.0,Male,Sepsis,2023-04-19,2023-04-24,Yes,No,Recovered
+PT0830,59.0,Female,Heart Failure,2023-07-01,2023-07-09,Yes,No,Recovered
+PT0831,40.0,Male,Stroke,2023-05-13,2023-05-21,Yes,No,Recovered
+PT0832,48.0,Female,Heart Failure,2023-06-24,2023-07-01,Yes,Yes,Recovered
+PT0833,46.0,Female,Heart Failure,2023-05-24,2023-05-28,Yes,No,Recovered
+PT0834,51.0,Female,Post-Op,2023-11-02,,Yes,No,Recovered
+PT0835,64.0,Female,Pneumonia,2023-12-26,2023-12-28,No,No,Recovered
+PT0836,69.0,Male,Post-Op,2023-05-22,2023-05-26,Yes,No,Recovered
+PT0837,92.0,Male,Pneumonia,2023-10-12,2023-10-20,Yes,Yes,Recovered
+PT0838,47.0,Female,Pneumonia,2023-01-06,2023-01-14,Yes,Yes,Recovered
+PT0839,82.0,Male,Heart Failure,2023-09-22,2023-09-26,No,No,Recovered
+PT0840,61.0,Female,Post-Op,2023-04-08,2023-04-13,No,No,Recovered
+PT0841,64.0,Female,Sepsis,2023-02-13,2023-02-22,Yes,Yes,Recovered
+PT0842,77.0,Female,Sepsis,2023-05-04,2023-05-16,Yes,No,Recovered
+PT0843,44.0,Male,Trauma,2023-07-28,2023-07-31,Yes,No,Recovered
+PT0844,71.0,Male,Sepsis,2023-09-08,2023-09-24,Yes,No,Recovered
+PT0845,67.0,Male,Heart Failure,2023-10-12,2023-10-16,Yes,No,Deceased
+PT0846,73.0,Male,Heart Failure,2023-05-04,2023-05-09,Yes,No,Recovered
+PT0847,70.0,Female,Heart Failure,2023-12-20,2023-12-27,Yes,Yes,Recovered
+PT0848,99.0,Male,Stroke,2023-09-01,2023-09-10,Yes,No,Recovered
+PT0849,53.0,Male,Pneumonia,2023-11-27,2023-12-03,Yes,Yes,Recovered
+PT0850,55.0,Male,Heart Failure,2023-09-09,2023-09-13,No,No,Recovered
+PT0851,53.0,Female,Pneumonia,2023-08-18,2023-08-28,Yes,Yes,Recovered
+PT0852,55.0,Female,Stroke,2023-01-09,2023-01-10,No,No,Recovered
+PT0853,53.0,Male,Sepsis,2023-02-17,2023-02-27,Yes,No,Deceased
+PT0854,86.0,Male,Heart Failure,2023-05-31,2023-06-10,Yes,No,Deceased
+PT0855,90.0,Male,Sepsis,2023-04-24,2023-05-07,Yes,Yes,Recovered
+PT0856,54.0,Male,Pneumonia,2023-07-27,2023-08-11,Yes,Yes,Recovered
+PT0857,50.0,Female,Pneumonia,2023-12-21,2023-12-25,No,No,Recovered
+PT0858,73.0,Female,Sepsis,2023-05-05,2023-05-14,Yes,No,Deceased
+PT0859,55.0,Male,Post-Op,2023-06-06,2023-06-12,Yes,No,Recovered
+PT0860,76.0,Male,Pneumonia,2023-12-06,2023-12-09,No,No,Recovered
+PT0861,68.0,Female,Trauma,2023-10-25,2023-10-30,Yes,No,Recovered
+PT0862,37.0,Male,Trauma,2023-07-08,2023-07-13,No,No,Deceased
+PT0863,92.0,Female,Heart Failure,2023-08-31,2023-09-20,Yes,No,Deceased
+PT0864,97.0,Male,Sepsis,2023-10-11,2023-10-21,Yes,Yes,Deceased
+PT0865,53.0,Male,Pneumonia,2023-09-29,2023-10-06,Yes,No,Recovered
+PT0866,58.0,Male,Post-Op,2023-06-26,2023-06-28,No,No,Recovered
+PT0867,70.0,Male,Pneumonia,2023-08-06,2023-08-08,No,No,Recovered
+PT0868,71.0,Female,Sepsis,2023-10-09,2023-10-23,Yes,Yes,Deceased
+PT0869,76.0,Male,Heart Failure,2023-06-19,2023-06-24,No,No,Recovered
+PT0870,99.0,Male,Post-Op,2023-06-30,2023-07-02,No,No,Recovered
+PT0871,61.0,Male,Post-Op,2023-12-26,2023-12-27,No,No,Recovered
+PT0872,50.0,Male,Sepsis,2023-08-21,2023-08-26,Yes,Yes,Recovered
+PT0873,40.0,Male,Stroke,2023-05-19,2023-05-22,Yes,No,Recovered
+PT0874,51.0,Male,Pneumonia,2023-06-06,2023-06-13,Yes,Yes,Deceased
+PT0875,64.0,Female,Pneumonia,2023-05-09,2023-05-23,Yes,Yes,Recovered
+PT0876,97.0,Male,Post-Op,2023-04-29,2023-05-06,Yes,No,Deceased
+PT0877,55.0,Male,Pneumonia,2023-03-03,2023-03-06,No,No,Recovered
+PT0878,69.0,Female,Pneumonia,2023-04-09,2023-04-19,Yes,No,Recovered
+PT0879,64.0,Male,Sepsis,2023-06-11,2023-06-21,Yes,No,Recovered
+PT0880,86.0,Female,Post-Op,2023-03-03,2023-03-07,Yes,No,Recovered
+PT0881,99.0,Male,Post-Op,2023-10-02,2023-10-16,Yes,No,Recovered
+PT0882,55.0,Female,Stroke,2023-12-20,2023-12-25,No,No,Recovered
+PT0883,56.0,Female,Post-Op,2023-04-05,2023-04-07,No,No,Recovered
+PT0884,83.0,Female,Sepsis,2023-04-09,2023-04-22,Yes,Yes,Recovered
+PT0885,77.0,Female,Heart Failure,2023-04-21,2023-04-22,No,No,Recovered
+PT0886,98.0,Male,Pneumonia,2023-09-05,2023-09-11,Yes,Yes,Recovered
+PT0887,75.0,Female,Sepsis,2023-05-22,2023-06-11,Yes,No,Deceased
+PT0888,58.0,Male,Heart Failure,2023-10-29,2023-11-03,Yes,No,Recovered
+PT0889,75.0,Male,Trauma,2023-09-26,2023-10-08,Yes,No,Recovered
+PT0890,84.0,Male,Sepsis,2023-11-02,2023-11-15,Yes,Yes,Deceased
+PT0891,79.0,Male,Pneumonia,2023-05-25,2023-06-07,Yes,Yes,Recovered
+PT0892,74.0,Male,Pneumonia,2023-02-21,2023-03-06,Yes,Yes,Recovered
+PT0893,84.0,Female,Pneumonia,2023-04-10,2023-04-15,No,No,Recovered
+PT0894,86.0,Male,Trauma,2023-06-01,2023-06-08,Yes,No,Deceased
+PT0895,89.0,Female,Heart Failure,2023-04-27,2023-05-10,Yes,No,Recovered
+PT0896,76.0,Female,Heart Failure,2023-07-04,2023-07-18,Yes,No,Recovered
+PT0897,61.0,Male,Post-Op,2023-04-02,2023-04-04,Yes,No,Recovered
+PT0898,67.0,Male,Sepsis,2023-06-04,2023-06-16,Yes,Yes,Deceased
+PT0899,86.0,Male,Heart Failure,2023-01-08,2023-01-12,No,No,Recovered
+PT0900,50.0,Male,Pneumonia,2023-10-01,2023-10-08,Yes,Yes,Recovered
+PT0901,71.0,Male,Heart Failure,2023-03-06,2023-03-09,No,No,Recovered
+PT0902,57.0,Male,Trauma,2023-05-21,2023-05-27,Yes,No,Recovered
+PT0903,65.0,Male,Post-Op,2023-01-24,2023-01-29,No,No,Recovered
+PT0904,88.0,Female,Pneumonia,2023-01-28,2023-02-13,Yes,Yes,Deceased
+PT0905,68.0,Female,Post-Op,2023-10-11,2023-10-13,No,No,Recovered
+PT0906,65.0,Male,Sepsis,2023-05-30,2023-06-03,Yes,No,Recovered
+PT0907,40.0,Female,Sepsis,2023-12-24,2024-01-03,Yes,Yes,Deceased
+PT0908,78.0,Male,Pneumonia,2023-03-06,2023-03-20,Yes,Yes,Deceased
+PT0909,76.0,Male,Pneumonia,2023-11-23,2023-12-02,Yes,Yes,Deceased
+PT0910,99.0,Female,Heart Failure,2023-09-09,2023-09-10,No,No,Recovered
+PT0911,59.0,Male,Stroke,2023-02-22,2023-02-27,No,No,Recovered
+PT0912,68.0,Male,Trauma,2023-01-07,2023-01-10,Yes,No,Recovered
+PT0913,69.0,Female,Heart Failure,2023-10-21,2023-10-24,No,No,Recovered
+PT0914,93.0,Female,Heart Failure,2023-05-26,2023-05-28,No,No,Recovered
+PT0915,63.0,Female,Sepsis,2023-08-29,2023-09-04,Yes,Yes,Deceased
+PT0916,70.0,Female,Sepsis,2023-09-03,2023-09-12,Yes,No,Recovered
+PT0917,75.0,Female,Heart Failure,2023-08-14,2023-08-19,Yes,No,Recovered
+PT0918,68.0,Male,Pneumonia,2023-06-24,2023-06-27,No,No,Recovered
+PT0919,56.0,Male,Post-Op,2023-04-05,2023-04-12,Yes,No,Deceased
+PT0920,68.0,Male,Sepsis,2023-01-27,2023-02-02,Yes,Yes,Deceased
+PT0921,84.0,Male,Sepsis,2023-05-10,2023-05-19,Yes,Yes,Recovered
+PT0922,46.0,Male,Pneumonia,2023-09-02,2023-09-05,No,No,Recovered
+PT0923,67.0,Male,Pneumonia,2023-02-28,2023-03-12,Yes,No,Recovered
+PT0924,52.0,Female,Sepsis,2023-02-03,2023-02-12,Yes,Yes,Recovered
+PT0925,86.0,Female,Stroke,2023-07-25,2023-08-01,Yes,No,Deceased
+PT0926,37.0,Female,Sepsis,2023-09-09,2023-09-19,Yes,No,Recovered
+PT0927,54.0,Male,Stroke,2023-02-07,2023-02-11,Yes,Yes,Deceased
+PT0928,71.0,Female,Pneumonia,2023-10-23,2023-10-28,No,No,Recovered
+PT0929,93.0,Male,Sepsis,2023-11-19,2023-12-02,Yes,No,Recovered
+PT0930,63.0,Female,Pneumonia,2023-12-18,2023-12-19,No,No,Recovered
+PT0931,55.0,Male,Post-Op,2023-01-28,2023-02-06,Yes,No,Recovered
+PT0932,98.0,Female,Pneumonia,2023-03-19,2023-03-21,No,No,Recovered
+PT0933,38.0,Male,Post-Op,2023-03-18,2023-03-24,Yes,No,Recovered
+PT0934,25.0,Female,Sepsis,2023-10-16,2023-10-28,Yes,Yes,Recovered
+PT0935,72.0,Female,Post-Op,2023-06-05,2023-06-07,No,No,Recovered
+PT0936,55.0,Male,Pneumonia,2023-02-13,2023-02-23,Yes,Yes,Recovered
+PT0937,46.0,Male,Stroke,2023-05-08,2023-05-21,Yes,No,Recovered
+PT0938,77.0,Female,Heart Failure,2023-03-02,2023-03-07,No,No,Recovered
+PT0939,69.0,Male,Trauma,2023-10-13,2023-10-18,Yes,No,Recovered
+PT0940,54.0,Female,Pneumonia,2023-08-02,2023-08-07,No,No,Recovered
+PT0941,41.0,Female,Sepsis,2023-11-07,2023-11-12,Yes,Yes,Deceased
+PT0942,80.0,Male,Sepsis,2023-11-02,2023-11-07,Yes,Yes,Recovered
+PT0943,76.0,Male,Post-Op,2023-11-13,2023-11-17,Yes,No,Recovered
+PT0944,63.0,Male,Heart Failure,2023-04-26,2023-04-28,Yes,No,Recovered
+PT0945,98.0,Female,Post-Op,2023-09-25,2023-10-09,Yes,No,Deceased
+PT0946,45.0,Male,Pneumonia,2023-07-14,2023-07-25,Yes,Yes,Recovered
+PT0947,37.0,Male,Pneumonia,2023-08-19,2023-08-21,No,No,Recovered
+PT0948,52.0,Male,Sepsis,2023-08-15,2023-08-24,Yes,Yes,Deceased
+PT0949,64.0,Female,Trauma,2023-06-02,2023-06-07,Yes,No,Recovered
+PT0950,69.0,Female,Stroke,2023-10-29,2023-11-05,Yes,No,Recovered
+PT0951,60.0,Female,Trauma,2023-08-08,2023-08-13,Yes,No,Recovered
+PT0952,71.0,Male,Pneumonia,2023-06-06,2023-06-10,No,No,Recovered
+PT0953,42.0,Female,Stroke,2023-10-19,2023-10-27,Yes,No,Recovered
+PT0954,90.0,Female,Stroke,2023-11-14,2023-11-22,Yes,No,Deceased
+PT0955,63.0,Female,Pneumonia,2023-01-31,2023-02-09,Yes,Yes,Recovered
+PT0956,85.0,Female,Post-Op,2023-11-09,2023-11-15,Yes,No,Recovered
+PT0957,71.0,Male,Trauma,2023-02-20,2023-02-26,Yes,No,Recovered
+PT0958,73.0,Male,Post-Op,2023-04-17,2023-04-25,Yes,No,Recovered
+PT0959,75.0,Female,Stroke,2023-11-17,2023-11-20,No,No,Recovered
+PT0960,73.0,Male,Pneumonia,2023-04-19,2023-04-27,Yes,Yes,Recovered
+PT0961,76.0,Female,Pneumonia,2023-05-16,2023-05-17,No,No,Recovered
+PT0962,88.0,Female,Trauma,2023-12-05,2023-12-15,Yes,No,Recovered
+PT0963,68.0,Male,Sepsis,2023-02-11,2023-02-18,Yes,Yes,Recovered
+PT0964,77.0,Female,Stroke,2023-03-22,2023-03-26,No,No,Deceased
+PT0965,63.0,Male,Stroke,2023-05-03,2023-05-07,No,No,Recovered
+PT0966,90.0,Male,Stroke,2023-03-30,2023-04-05,Yes,Yes,Recovered
+PT0967,52.0,Female,Trauma,2023-10-10,2023-10-16,Yes,No,Recovered
+PT0968,97.0,Female,Pneumonia,2023-02-08,2023-02-10,No,No,Recovered
+PT0969,64.0,Male,Pneumonia,2023-03-22,2023-03-30,Yes,Yes,Recovered
+PT0970,39.0,Male,Sepsis,2023-01-02,2023-01-13,Yes,No,Deceased
+PT0971,67.0,Female,Pneumonia,2023-07-29,2023-07-31,No,No,Recovered
+PT0972,52.0,Female,Pneumonia,2023-08-19,2023-08-27,Yes,Yes,Recovered
+PT0973,80.0,Female,Pneumonia,2023-12-19,2023-12-22,No,No,Recovered
+PT0974,53.0,Male,Post-Op,2023-11-01,2023-11-04,No,No,Recovered
+PT0975,56.0,Male,Trauma,2023-08-29,,Yes,No,Recovered
+PT0976,30.0,Male,Sepsis,2023-05-30,2023-06-01,No,No,Recovered
+PT0977,56.0,Female,Pneumonia,2023-01-17,2023-01-26,Yes,Yes,Recovered
+PT0978,21.0,Male,Trauma,2023-04-29,,Yes,No,Recovered
+PT0979,36.0,Male,Sepsis,2023-05-28,2023-06-09,Yes,Yes,Recovered
+PT0980,78.0,Female,Sepsis,2023-05-25,2023-06-05,Yes,Yes,Recovered
+PT0981,79.0,Male,Sepsis,2023-12-26,2024-01-08,Yes,Yes,Recovered
+PT0982,72.0,Female,Heart Failure,2023-08-21,2023-08-23,No,No,Recovered
+PT0983,47.0,Female,Sepsis,2023-02-06,2023-02-18,Yes,No,Recovered
+PT0984,64.0,Female,Trauma,2023-12-18,2023-12-20,Yes,No,Recovered
+PT0985,64.0,Male,Pneumonia,2023-04-30,2023-05-03,No,No,Recovered
+PT0986,44.0,Male,Heart Failure,2023-05-16,2023-05-20,No,No,Recovered
+PT0987,92.0,Female,Pneumonia,2023-11-17,2023-11-24,Yes,Yes,Deceased
+PT0988,80.0,Female,Heart Failure,2023-10-29,2023-11-07,Yes,No,Recovered
+PT0989,61.0,Female,Stroke,2023-12-05,2023-12-06,No,No,Recovered
+PT0990,65.0,Male,Post-Op,2023-04-12,2023-04-13,No,No,Recovered
+PT0991,68.0,Female,Post-Op,2023-08-06,2023-08-09,No,No,Recovered
+PT0992,28.0,Female,Heart Failure,2023-02-28,2023-03-04,No,No,Recovered
+PT0993,60.0,Female,Trauma,2023-10-06,2023-10-13,Yes,No,Recovered
+PT0994,52.0,Female,Post-Op,2023-04-26,2023-04-30,No,No,Recovered
+PT0995,46.0,Female,Post-Op,2023-11-28,2023-11-30,No,No,Recovered
+PT0996,59.0,Female,Sepsis,2023-03-18,2023-03-26,Yes,Yes,Recovered
+PT0997,97.0,Male,Sepsis,2023-05-17,2023-05-28,Yes,No,Recovered
+PT0998,76.0,Male,Pneumonia,2023-03-14,2023-03-19,No,No,Recovered
+PT0999,54.0,Male,Stroke,2023-02-06,2023-02-09,No,No,Recovered
+PT1000,75.0,Male,Pneumonia,2023-01-31,2023-02-02,No,No,Recovered
+PT1001,90.0,Male,Pneumonia,2023-03-26,2023-03-28,No,No,Recovered
+PT1002,81.0,Male,Post-Op,2023-06-07,2023-06-11,No,No,Recovered
+PT1003,66.0,Male,Post-Op,2023-11-01,2023-11-14,Yes,No,Recovered
+PT1004,53.0,Male,Trauma,2023-10-19,2023-10-24,Yes,No,Recovered
+PT1005,77.0,Female,Pneumonia,2023-05-28,2023-06-06,Yes,Yes,Recovered
+PT1006,72.0,Female,Stroke,2023-08-13,2023-08-16,No,No,Recovered
+PT1007,81.0,Male,Pneumonia,2023-03-05,2023-03-16,Yes,Yes,Recovered
+PT1008,76.0,Female,Sepsis,2023-08-28,2023-09-06,Yes,Yes,Deceased
+PT1009,83.0,Male,Sepsis,2023-12-19,2023-12-25,Yes,Yes,Deceased
+PT1010,55.0,Male,Pneumonia,2023-06-05,2023-06-09,No,No,Recovered
+PT1011,88.0,Male,Pneumonia,2023-12-25,2024-01-06,Yes,Yes,Deceased
+PT1012,68.0,Male,Post-Op,2023-07-26,2023-07-30,No,No,Recovered
+PT1013,99.0,Female,Sepsis,2023-05-20,2023-05-30,Yes,Yes,Recovered
+PT1014,52.0,Female,Stroke,2023-09-14,2023-09-17,Yes,No,Deceased
+PT1015,96.0,Male,Heart Failure,2023-10-04,2023-10-13,Yes,No,Recovered
+PT1016,68.0,Male,Pneumonia,2023-09-10,2023-09-13,No,No,Recovered
+PT1017,53.0,Male,Heart Failure,2023-08-13,2023-08-14,No,No,Recovered
+PT1018,56.0,Male,Pneumonia,2023-02-11,2023-02-16,Yes,Yes,Deceased
+PT1019,59.0,Male,Heart Failure,2023-11-03,2023-11-06,No,No,Recovered
+PT1020,72.0,Male,Pneumonia,2023-01-21,2023-01-25,No,No,Recovered
+PT1021,74.0,Female,Sepsis,2023-08-10,2023-08-20,Yes,Yes,Recovered
+PT1022,54.0,Female,Sepsis,2023-06-15,2023-06-24,Yes,No,Recovered
+PT1023,64.0,Male,Heart Failure,2023-11-06,2023-11-09,No,No,Recovered
+PT1024,99.0,Female,Trauma,2023-05-09,2023-05-16,Yes,Yes,Recovered
+PT1025,96.0,Male,Pneumonia,2023-01-14,2023-01-19,Yes,Yes,Recovered
+PT1026,72.0,Male,Stroke,2023-02-16,2023-02-17,No,No,Recovered
+PT1027,65.0,Male,Stroke,2023-04-28,2023-05-03,Yes,No,Recovered
+PT1028,67.0,Female,Trauma,2023-12-12,2023-12-17,Yes,No,Recovered
+PT1029,76.0,Female,Post-Op,2023-10-22,2023-10-28,Yes,No,Recovered
+PT1030,46.0,Female,Heart Failure,2023-10-28,2023-11-04,Yes,No,Deceased
+PT1031,60.0,Male,Stroke,2023-01-11,2023-01-17,Yes,No,Recovered
+PT1032,34.0,Female,Post-Op,2023-12-11,2023-12-17,Yes,No,Recovered
+PT1033,72.0,Male,Pneumonia,2023-05-18,2023-05-19,No,No,Recovered
+PT1034,76.0,Female,Pneumonia,2023-10-23,2023-11-02,Yes,Yes,Recovered
+PT1035,56.0,Male,Sepsis,2023-01-21,2023-01-28,Yes,Yes,Recovered
+PT1036,93.0,Male,Post-Op,2023-03-31,2023-04-05,No,No,Recovered
+PT1037,42.0,Female,Post-Op,2023-08-29,2023-09-03,No,No,Recovered
+PT1038,38.0,Female,Sepsis,2023-09-23,2023-09-27,Yes,Yes,Recovered
+PT1039,69.0,Male,Heart Failure,2023-11-30,2023-12-03,No,No,Recovered
+PT1040,83.0,Female,Heart Failure,2023-08-15,2023-08-20,No,No,Recovered
+PT1041,95.0,Male,Sepsis,2023-05-23,2023-06-02,Yes,Yes,Recovered
+PT1042,56.0,Female,Trauma,2023-04-03,2023-04-05,Yes,No,Recovered
+PT1043,84.0,Female,Pneumonia,2023-10-27,2023-10-31,No,No,Recovered
+PT1044,64.0,Female,Sepsis,2023-08-12,2023-08-26,Yes,No,Recovered
+PT1045,61.0,Female,Heart Failure,2023-11-22,2023-11-28,Yes,No,Recovered
+PT1046,80.0,Male,Stroke,2023-09-09,2023-09-14,No,No,Recovered
+PT1047,76.0,Male,Sepsis,2023-02-16,2023-03-02,Yes,Yes,Recovered
+PT1048,36.0,Female,Stroke,2023-08-29,2023-09-03,No,No,Recovered
+PT1049,91.0,Male,Heart Failure,2023-06-28,2023-07-10,Yes,No,Recovered
+PT1050,89.0,Male,Sepsis,2023-07-29,2023-08-06,Yes,No,Recovered
+PT1051,53.0,Male,Sepsis,2023-06-20,2023-06-28,Yes,No,Recovered
+PT1052,72.0,Male,Heart Failure,2023-06-14,2023-06-15,No,No,Recovered
+PT1053,73.0,Female,Pneumonia,2023-12-10,2023-12-19,Yes,Yes,Deceased
+PT1054,69.0,Male,Trauma,2023-02-23,2023-03-01,Yes,No,Recovered
+PT1055,55.0,Female,Post-Op,2023-03-24,2023-03-27,No,No,Recovered
+PT1056,52.0,Male,Trauma,2023-06-18,2023-06-26,Yes,No,Recovered
+PT1057,64.0,Male,Pneumonia,2023-07-30,2023-08-02,No,No,Deceased
+PT1058,86.0,Male,Trauma,2023-12-22,2023-12-29,Yes,Yes,Deceased
+PT1059,74.0,Male,Pneumonia,2023-09-11,2023-09-13,No,No,Recovered
+PT1060,58.0,Male,Pneumonia,2023-05-28,2023-06-02,No,No,Recovered
+PT1061,78.0,Female,Sepsis,2023-12-06,2023-12-18,Yes,No,Recovered
+PT1062,18.0,Male,Sepsis,2023-07-25,2023-08-10,Yes,No,Recovered
+PT1063,85.0,Female,Stroke,2023-10-09,2023-10-18,Yes,No,Deceased
+PT1064,33.0,Male,Heart Failure,2023-01-19,2023-01-20,No,No,Recovered
+PT1065,58.0,Male,Pneumonia,2023-08-21,2023-08-22,No,No,Recovered
+PT1066,44.0,Female,Stroke,2023-02-15,2023-02-16,No,No,Recovered
+PT1067,41.0,Male,Pneumonia,2023-06-11,2023-06-28,Yes,Yes,Recovered
+PT1068,85.0,Male,Heart Failure,2023-05-10,2023-05-15,Yes,No,Recovered
+PT1069,56.0,Male,Pneumonia,2023-06-15,2023-06-26,Yes,Yes,Recovered
+PT1070,71.0,Male,Post-Op,2023-03-01,2023-03-13,Yes,No,Recovered
+PT1071,64.0,Female,Post-Op,2023-07-26,2023-07-30,No,No,Deceased
+PT1072,73.0,Male,Heart Failure,2023-09-21,2023-09-23,No,No,Recovered
+PT1073,66.0,Female,Pneumonia,2023-01-01,2023-01-06,No,No,Recovered
+PT1074,41.0,Female,Pneumonia,2023-12-03,2023-12-08,No,No,Recovered
+PT1075,82.0,Male,Post-Op,2023-10-05,2023-10-07,No,No,Recovered
+PT1076,56.0,Female,Pneumonia,2023-08-25,2023-08-28,No,No,Recovered
+PT1077,36.0,Male,Pneumonia,2023-07-31,2023-08-05,No,No,Recovered
+PT1078,57.0,Female,Sepsis,2023-01-28,2023-02-04,Yes,Yes,Recovered
+PT1079,92.0,Male,Heart Failure,2023-04-07,2023-04-13,Yes,No,Recovered
+PT1080,80.0,Female,Heart Failure,2023-09-23,2023-09-29,Yes,Yes,Recovered
+PT1081,58.0,Male,Post-Op,2023-07-05,2023-07-10,No,No,Recovered
+PT1082,58.0,Male,Pneumonia,2023-11-15,2023-11-27,Yes,Yes,Recovered
+PT1083,59.0,Female,Pneumonia,2023-09-13,2023-09-23,Yes,Yes,Recovered
+PT1084,99.0,Female,Post-Op,2023-11-17,2023-11-23,Yes,No,Recovered
+PT1085,71.0,Male,Post-Op,2023-08-15,2023-08-20,No,No,Recovered
+PT1086,72.0,Male,Pneumonia,2023-01-27,2023-02-01,No,No,Recovered
+PT1087,83.0,Female,Heart Failure,2023-04-15,2023-04-27,Yes,No,Recovered
+PT1088,69.0,Female,Pneumonia,2023-05-17,2023-05-26,Yes,Yes,Deceased
+PT1089,60.0,Female,Trauma,2023-10-09,2023-10-18,Yes,No,Recovered
+PT1090,61.0,Female,Sepsis,2023-03-09,2023-03-12,No,No,Recovered
+PT1091,63.0,Female,Trauma,2023-05-28,2023-06-04,Yes,No,Recovered
+PT1092,64.0,Female,Stroke,2023-08-13,2023-08-14,No,No,Recovered
+PT1093,78.0,Male,Heart Failure,2023-12-24,2023-12-27,No,No,Recovered
+PT1094,65.0,Male,Sepsis,2023-09-06,2023-09-13,Yes,No,Recovered
+PT1095,78.0,Female,Heart Failure,2023-03-04,2023-03-08,Yes,Yes,Recovered
+PT1096,63.0,Female,Pneumonia,2023-01-15,2023-01-19,No,No,Recovered
+PT1097,66.0,Male,Sepsis,2023-11-19,2023-11-28,Yes,Yes,Deceased
+PT1098,29.0,Male,Stroke,2023-11-08,2023-11-11,No,No,Recovered
+PT1099,81.0,Female,Trauma,2023-05-03,2023-05-06,Yes,No,Recovered
+PT1100,71.0,Male,Heart Failure,2023-03-23,2023-03-28,No,No,Recovered
+PT1101,82.0,Male,Stroke,2023-06-09,2023-06-14,Yes,No,Deceased
+PT1102,18.0,Male,Sepsis,2023-10-10,2023-10-26,Yes,No,Recovered
+PT1103,99.0,Male,Pneumonia,2023-01-08,2023-01-21,Yes,Yes,Recovered
+PT1104,62.0,Male,Sepsis,2023-10-10,2023-10-22,Yes,Yes,Recovered
+PT1105,84.0,Male,Stroke,2023-07-28,2023-08-06,Yes,No,Recovered
+PT1106,46.0,Male,Trauma,2023-02-17,2023-02-19,Yes,No,Recovered
+PT1107,76.0,Female,Stroke,2023-04-26,2023-05-03,Yes,No,Recovered
+PT1108,46.0,Male,Sepsis,2023-02-28,2023-03-12,Yes,No,Recovered
+PT1109,53.0,Female,Pneumonia,2023-08-25,2023-08-27,No,No,Recovered
+PT1110,99.0,Female,Heart Failure,2023-03-02,2023-03-09,Yes,No,Deceased
+PT1111,61.0,Male,Pneumonia,2023-11-28,2023-12-03,No,No,Recovered
+PT1112,68.0,Female,Post-Op,2023-03-20,2023-03-27,Yes,No,Recovered
+PT1113,80.0,Male,Post-Op,2023-09-13,2023-09-15,No,No,Recovered
+PT1114,73.0,Female,Stroke,2023-05-30,2023-06-01,No,No,Recovered
+PT1115,67.0,Male,Pneumonia,2023-09-18,2023-09-19,No,No,Recovered
+PT1116,71.0,Female,Pneumonia,2023-05-20,2023-05-29,Yes,Yes,Recovered
+PT1117,99.0,Female,Sepsis,2023-08-01,2023-08-07,Yes,Yes,Recovered
+PT1118,63.0,Male,Pneumonia,2023-09-05,2023-09-11,Yes,No,Recovered
+PT1119,68.0,Male,Pneumonia,2023-08-30,2023-09-07,Yes,Yes,Deceased
+PT1120,83.0,Female,Stroke,2023-05-05,2023-05-18,Yes,No,Recovered
+PT1121,84.0,Female,Stroke,2023-08-22,2023-08-25,No,No,Deceased
+PT1122,86.0,Male,Sepsis,2023-10-10,2023-10-23,Yes,Yes,Recovered
+PT1123,76.0,Female,Pneumonia,2023-03-16,2023-03-18,No,No,Recovered
+PT1124,44.0,Male,Sepsis,2023-07-16,2023-07-25,Yes,No,Recovered
+PT1125,94.0,Female,Sepsis,2023-04-08,2023-04-21,Yes,No,Recovered
+PT1126,44.0,Male,Post-Op,2023-11-03,2023-11-08,Yes,No,Recovered
+PT1127,70.0,Female,Sepsis,2023-09-18,2023-09-27,Yes,Yes,Deceased
+PT1128,51.0,Male,Pneumonia,2023-03-11,,No,No,Recovered
+PT1129,63.0,Male,Sepsis,2023-02-05,2023-02-15,Yes,Yes,Recovered
+PT1130,70.0,Male,Post-Op,2023-05-22,2023-05-27,Yes,No,Recovered
+PT1131,70.0,Male,Heart Failure,2023-08-01,2023-08-05,Yes,No,Recovered
+PT1132,72.0,Male,Pneumonia,2023-06-24,2023-07-05,Yes,Yes,Deceased
+PT1133,94.0,Male,Heart Failure,2023-09-17,2023-09-23,Yes,No,Recovered
+PT1134,73.0,Female,Stroke,2023-05-17,2023-05-29,Yes,No,Recovered
+PT1135,60.0,Male,Trauma,2023-01-02,2023-01-06,Yes,Yes,Recovered
+PT1136,82.0,Male,Pneumonia,2023-05-25,2023-06-03,Yes,Yes,Recovered
+PT1137,86.0,Male,Post-Op,2023-06-02,2023-06-11,Yes,No,Recovered
+PT1138,42.0,Male,Trauma,2023-10-28,2023-11-06,Yes,No,Recovered
+PT1139,75.0,Male,Trauma,2023-10-24,2023-10-30,Yes,No,Recovered
+PT1140,77.0,Male,Stroke,2023-12-04,2023-12-10,Yes,No,Recovered
+PT1141,59.0,Male,Stroke,2023-09-08,2023-09-12,No,No,Recovered
+PT1142,89.0,Male,Pneumonia,2023-03-18,2023-03-27,Yes,Yes,Deceased
+PT1143,62.0,Male,Post-Op,2023-08-17,2023-08-22,Yes,No,Recovered
+PT1144,67.0,Female,Heart Failure,2023-10-03,2023-10-11,Yes,No,Recovered
+PT1145,61.0,Male,Stroke,2023-09-05,2023-09-08,No,No,Recovered
+PT1146,65.0,Male,Pneumonia,2023-06-26,2023-07-02,Yes,Yes,Recovered
+PT1147,45.0,Female,Stroke,2023-06-20,2023-06-29,Yes,No,Deceased
+PT1148,39.0,Male,Post-Op,2023-10-10,2023-10-14,No,No,Recovered
+PT1149,93.0,Female,Sepsis,2023-10-06,2023-10-17,Yes,Yes,Recovered
+PT1150,49.0,Male,Post-Op,2023-07-13,2023-07-16,Yes,No,Recovered
+PT1151,47.0,Female,Heart Failure,2023-08-22,2023-08-25,No,No,Recovered
+PT1152,26.0,Female,Post-Op,2023-06-14,2023-06-22,Yes,No,Recovered
+PT1153,53.0,Male,Pneumonia,2023-04-07,2023-04-10,No,No,Recovered
+PT1154,41.0,Female,Pneumonia,2023-12-24,2023-12-26,No,No,Recovered
+PT1155,94.0,Male,Trauma,2023-05-03,2023-05-11,Yes,No,Recovered
+PT1156,83.0,Male,Pneumonia,2023-10-20,2023-10-26,Yes,Yes,Recovered
+PT1157,52.0,Female,Post-Op,2023-07-16,2023-07-21,Yes,No,Recovered
+PT1158,99.0,Female,Heart Failure,2023-04-30,2023-05-11,Yes,No,Recovered
+PT1159,82.0,Male,Heart Failure,2023-07-30,2023-08-05,Yes,No,Recovered
+PT1160,59.0,Male,Pneumonia,2023-01-23,2023-01-31,Yes,Yes,Recovered
+PT1161,20.0,Male,Heart Failure,2023-06-12,2023-06-15,No,No,Recovered
+PT1162,99.0,Male,Pneumonia,2023-08-31,2023-09-05,No,No,Recovered
+PT1163,39.0,Female,Sepsis,2023-07-15,2023-07-18,No,No,Recovered
+PT1164,35.0,Male,Pneumonia,2023-07-17,2023-07-20,No,No,Recovered
+PT1165,83.0,Male,Sepsis,2023-12-06,2023-12-14,Yes,Yes,Deceased
+PT1166,99.0,Male,Trauma,2023-11-30,2023-12-11,Yes,No,Recovered
+PT1167,89.0,Male,Trauma,2023-03-19,2023-03-26,Yes,Yes,Deceased
+PT1168,75.0,Male,Pneumonia,2023-09-11,2023-09-15,No,No,Recovered
+PT1169,75.0,Female,Stroke,2023-01-19,2023-01-28,Yes,No,Recovered
+PT1170,80.0,Female,Pneumonia,2023-03-06,2023-03-15,Yes,No,Recovered
+PT1171,78.0,Female,Stroke,2023-09-15,2023-09-17,No,No,Recovered
+PT1172,70.0,Male,Post-Op,2023-10-30,2023-11-08,Yes,No,Recovered
+PT1173,66.0,Female,Trauma,2023-06-19,2023-06-22,Yes,Yes,Recovered
+PT1174,63.0,Female,Pneumonia,2023-02-21,2023-02-24,No,No,Recovered
+PT1175,51.0,Female,Post-Op,2023-08-14,2023-08-16,Yes,No,Recovered
+PT1176,,Male,Pneumonia,2023-02-21,2023-02-24,No,No,Recovered
+PT1177,34.0,Male,Trauma,2023-09-27,2023-10-01,No,No,Recovered
+PT1178,63.0,Male,Sepsis,2023-08-22,2023-09-02,Yes,Yes,Recovered
+PT1179,47.0,Male,Stroke,2023-01-08,2023-01-12,No,No,Recovered
+PT1180,45.0,Male,Stroke,2023-03-15,2023-03-20,Yes,No,Recovered
+PT1181,68.0,Male,Stroke,2023-07-29,2023-08-02,Yes,No,Recovered
+PT1182,90.0,Male,Sepsis,2023-12-02,2023-12-19,Yes,No,Deceased
+PT1183,81.0,Female,Trauma,2023-03-21,2023-03-25,Yes,No,Recovered
+PT1184,36.0,Male,Sepsis,2023-02-08,2023-02-17,Yes,No,Recovered
+PT1185,47.0,Male,Stroke,2023-08-29,2023-09-03,Yes,No,Deceased
+PT1186,81.0,Female,Pneumonia,2023-05-16,2023-05-25,Yes,Yes,Deceased
+PT1187,47.0,Female,Pneumonia,2023-06-23,2023-06-24,No,No,Recovered
+PT1188,60.0,Female,Heart Failure,2023-11-16,2023-11-23,Yes,No,Recovered
+PT1189,74.0,Female,Pneumonia,2023-12-21,2023-12-26,No,No,Recovered
+PT1190,47.0,Male,Sepsis,2023-07-23,2023-07-28,Yes,Yes,Deceased
+PT1191,66.0,Female,Sepsis,2023-11-29,2023-12-06,Yes,No,Recovered
+PT1192,40.0,Male,Pneumonia,2023-02-11,2023-02-12,No,No,Recovered
+PT1193,54.0,Male,Post-Op,2023-06-18,2023-06-23,No,No,Recovered
+PT1194,70.0,Male,Post-Op,2023-12-12,2023-12-20,Yes,No,Recovered
+PT1195,36.0,Male,Sepsis,2023-10-01,2023-10-07,Yes,No,Recovered
+PT1196,72.0,Male,Pneumonia,2023-07-14,2023-07-15,No,No,Recovered
+PT1197,64.0,Female,Sepsis,2023-06-12,2023-06-19,Yes,No,Recovered
+PT1198,74.0,Female,Sepsis,2023-11-17,2023-12-01,Yes,No,Recovered
+PT1199,69.0,Female,Stroke,2023-09-07,2023-09-10,No,No,Deceased
+PT1200,89.0,Male,Stroke,2023-10-05,2023-10-09,No,No,Recovered

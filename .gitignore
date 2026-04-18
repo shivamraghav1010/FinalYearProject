@@ -1,0 +1,12 @@
+# Python virtual environment
+venv/
+env/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Checkpoints
+.ipynb_checkpoints/
